@@ -1,0 +1,47 @@
+{
+  "Bridge": [
+    "Closure planning",
+    "A bridge shift can include access setup, demolition by others, steel fit-up, inspection and the handoff for concrete or paving. Give the estimator the time available at the connection as well as the full closure window.",
+    "Separate repeated details from repairs that depend on conditions after exposure. Mark any steel that requires an inspector’s release before the next trade can start."
+  ],
+  "Steel": [
+    "Shop and field work",
+    "Mark the connections the shop will complete and the pieces the erector will deliver loose. Identify where dimensions can be verified before fabrication and which connections depend on the position of steel already in place.",
+    "When the same detail occurs across several bays, identify a typical connection and list the exceptions. Include access from the floor or deck and the limits of finish restoration."
+  ],
+  "Commercial": [
+    "Working around occupants",
+    "On an occupied site, one area may have to reopen before another is released. A floor plan with access hours helps separate work that can share a crew visit from work that needs its own shift.",
+    "List who handles removal, protection of finishes, material delivery, lifts and access to concealed steel. Mark items that have to be inspected before ceilings or walls close."
+  ],
+  "Water": [
+    "Outage coordination",
+    "Separate removable components from fixed connections that depend on a water level change or equipment shutdown. Mark what can be fitted in a staging area and what needs a field measurement after disassembly.",
+    "Include the owner’s acceptance criteria and the turnover sequence. Note which connections become inaccessible once the next assembly is set."
+  ],
+  "Marine": [
+    "Access from land or water",
+    "Mark each repair by station and working elevation. Identify whether material can reach the connection from land or needs a crane, barge or work float. Our scope review focuses on exposed steel accessible to the field crew.",
+    "Share operating hours for the berth and which areas will be released at each tide. Include the limits of coating removal and restoration."
+  ],
+  "Foundations": [
+    "Planning a driving or drilling shift",
+    "Break out test locations, production quantities and possible extra lengths. For example, a splice made in the leads can hold the crane while a splice in a staging yard may be prepared ahead of installation.",
+    "Identify who furnishes splice material and handling equipment. Include any intervals for inspection and how the superintendent will authorize changes when final lengths differ from the estimate."
+  ],
+  "Industrial": [
+    "Production handoff",
+    "Split the work list into items that can be measured or prepared during production and those that require a released work area. Include any guards, grating or platforms that have to come out and go back.",
+    "List each equipment owner and the person who accepts the repair. For work discovered after disassembly, agree on a process for getting a detail and authorizing additional time."
+  ],
+  "Power": [
+    "Site releases and access",
+    "Identify each asset on a route map or yard layout and mark where material can be delivered. Group structures with the same approved detail and keep a separate list of field exceptions.",
+    "Include the utility’s site-release procedure, equipment restrictions and requirements for restoring protective finishes. The utility controls electrical operations and outage authorization."
+  ],
+  "Rail": [
+    "Coordinating the work window",
+    "Send the railroad or carrier’s approved access plan with the steel details. Identify fixed release times, equipment movements and the items the crew can prepare before the site becomes available.",
+    "Break out handling, inspection and removal of temporary attachments. Flag work that has to be completed before the load moves or access closes."
+  ]
+}

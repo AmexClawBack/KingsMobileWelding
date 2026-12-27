@@ -8,31 +8,27 @@
   "blocks": [
     [
       "h",
-      "Virginia Beach’s $518M Flood Protection Project: What Is Being Built?"
+      "Define the structures"
     ],
     [
       "p",
-      "The Windsor Woods, Princess Anne Plaza and The Lakes Stormwater Improvements project is designed to improve stormwater management and reduce flooding in neighborhoods that have historically experienced severe flooding. Public project descriptions identify major elements such as large pump stations, tide gates to minimize tidal impacts, stormwater storage, flood barriers and drainage channel upgrades."
+      "A Virginia Beach drainage package may combine stormwater storage, pump stations, tide gates, flood barriers and channel improvements. For estimating, give each structure its own work list and separate temporary steel from permanent connections."
     ],
     [
       "h",
-      "Where Field Welding Shows Up on Flood Protection Projects"
+      "Price the interfaces"
     ],
     [
       "p",
-      "Field welding on flood protection work is usually tied to a specific construction need. It may be planned in the drawings, requested because of field conditions, needed for a temporary works phase, required to close an inspection item or used to support access and installation around a pump station, tide gate or flood barrier."
+      "A pump station may call for frames, platforms, brackets and equipment supports. Tide gates can add embedded plates, guides and field attachments. Ask which assemblies will arrive complete and where final fit-up occurs."
     ],
     [
-      "li",
-      "Pump station support steel: frames, platforms, brackets, access steel, equipment support steel and structural attachments when specified."
+      "h",
+      "Coordinate water access"
     ],
     [
-      "li",
-      "Tide gate and flood barrier support: structural steel, embedded plates, connection steel, access components and field modifications."
-    ],
-    [
-      "li",
-      "Heavy civil modifications: repair plates, stiffeners, brackets, field fit-up corrections, punch-list welding and schedule-driven support."
+      "p",
+      "For work near a channel, request the proposed water control sequence and access method. A short window for field welding may sit between dewatering and the next concrete placement."
     ]
   ]
 }

@@ -32,12 +32,14 @@
     "check:seo": "node tests/crawl.mjs",
     "check:duplicates": "node tests/crawl.mjs",
     "check:external": "node tests/external.mjs",
+    "test:analytics": "node tests/analytics.mjs",
+    "test:pages": "node tests/all-pages.mjs",
     "test:responsive": "node tests/responsive.mjs",
     "test:a11y": "node tests/responsive.mjs",
     "test:performance": "node tests/performance.mjs",
     "test:inheritance": "node tests/inheritance.mjs",
     "check": "npm run build && npm run check:links",
-    "test": "npm run check && npm run test:inheritance && npm run test:responsive",
+    "test": "npm run check && npm run test:inheritance && npm run test:responsive && npm run test:pages && npm run test:analytics",
     "cms:import": "node scripts/import-posts.mjs"
   }
 }

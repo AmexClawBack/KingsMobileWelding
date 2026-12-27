@@ -25,14 +25,7 @@
             "hydraulic-steel-structures"
           ]
         ],
-        [
-          "Field support",
-          [
-            "weathering-steel-welding",
-            "supplemental-welding-crews",
-            "emergency-welding"
-          ]
-        ]
+        ["Field support", ["weathering-steel-welding", "supplemental-welding-crews", "emergency-welding"]]
       ]
     ],
     [
@@ -78,14 +71,8 @@
         ]
       ]
     ],
-    [
-      "Projects",
-      "/past-performance/"
-    ],
-    [
-      "Qualifications",
-      "/qualifications/"
-    ],
+    ["Projects", "/past-performance/"],
+    ["Qualifications", "/qualifications/"],
     [
       "Company",
       "/about.html",
@@ -93,79 +80,34 @@
         [
           "Company",
           [
-            [
-              "About Kings",
-              "/about.html"
-            ],
-            [
-              "Nationwide Service Areas",
-              "/areas/"
-            ],
-            [
-              "Industry Associations",
-              "/about.html#associations"
-            ],
-            [
-              "Insights & Articles",
-              "/blog/"
-            ],
-            [
-              "Careers",
-              "/careers/"
-            ],
-            [
-              "Contact",
-              "/contact/"
-            ]
+            ["About Kings", "/about.html"],
+            ["Nationwide Service Areas", "/areas/"],
+            ["Industry Associations", "/about.html#associations"],
+            ["Insights & Articles", "/blog/"],
+            ["Careers", "/careers/"],
+            ["Contact", "/contact/"]
           ]
         ]
       ]
     ]
   ],
-  "quote": [
-    "Request a Quote",
-    "/contact/"
-  ],
+  "quote": ["Request a Quote", "/contact/"],
   "footer": {
-    "Explore": [
-      "/services/",
-      "/industries/",
-      "/past-performance/",
-      "/areas/",
-      "/blog/"
-    ],
+    "Explore": ["/services/", "/industries/", "/past-performance/", "/areas/", "/blog/"],
     "Contractors": [
       "/qualifications/",
-      [
-        "Safety",
-        "/safety-compliance/"
-      ],
-      [
-        "Procurement",
-        "/procurement/"
-      ],
-      [
-        "Capability Statement",
-        "/assets/docs/KMW_Capabilities_Statement.pdf"
-      ],
-      [
-        "Request Documents",
-        "/procurement/#documents"
-      ]
+      ["Safety", "/safety-compliance/"],
+      ["Procurement", "/procurement/"],
+      ["Capability Statement", "/assets/docs/KMW_Capabilities_Statement.pdf"],
+      ["Request Documents", "/procurement/#documents"]
     ],
     "Company": [
       "/about.html",
       "/about.html#associations",
       "/careers/",
       "/contact/",
-      [
-        "Privacy",
-        "/privacy.html"
-      ],
-      [
-        "Terms",
-        "/terms.html"
-      ]
+      ["Privacy", "/privacy.html"],
+      ["Terms", "/terms.html"]
     ]
   },
   "core": [

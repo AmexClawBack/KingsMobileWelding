@@ -8,47 +8,27 @@
   "blocks": [
     [
       "h",
-      "On-Site Welding Services Tailored for Industrial Facilities"
-    ],
-    [
-      "li",
-      "Dumpster Gates & Enclosures Secure, reinforced gates that improve facility safety and cleanliness."
-    ],
-    [
-      "li",
-      "RTU Curb & Rooftop Steel Welding Precision welding for rooftop unit supports and HVAC modifications."
-    ],
-    [
-      "li",
-      "Bollards & Safety Barriers Protect critical infrastructure, pedestrian areas, and loading docks with properly installed steel bollards."
-    ],
-    [
-      "h",
-      "Meeting OSHA & Industry Safety Standards"
-    ],
-    [
-      "li",
-      "Jobsite Safety: All work is performed using proper PPE, grounding, and fire protection protocols."
+      "Separate work by release area"
     ],
     [
       "p",
-      "Whether you need modifications to existing structures or new installations, our mobile rig is fully equipped to handle industrial-scale projects on demand."
+      "A plant may release one conveyor while the adjacent line stays in service. Mark the repair locations and identify who will turn each area over to the crew. Tie the work list to the facility’s permit system and shutdown plan."
     ],
     [
       "h",
-      "Avoid Downtime and Fines with Preventative Maintenance"
+      "Price the support work"
     ],
     [
-      "li",
-      "Extend the lifespan of structural steel"
+      "p",
+      "Include removal and reinstallation of guards, access to equipment bases and restoration of platforms or handrails. Identify responsibilities for isolation, fire watch and post-work checks with site management."
     ],
     [
-      "li",
-      "Reduce unplanned shutdowns"
+      "h",
+      "Plan the return to service"
     ],
     [
-      "li",
-      "Avoid emergency repair costs"
+      "p",
+      "Agree on inspection records and a handoff contact for each work order. If new damage becomes visible during disassembly, document the finding and get direction before changing the repair."
     ]
   ]
 }

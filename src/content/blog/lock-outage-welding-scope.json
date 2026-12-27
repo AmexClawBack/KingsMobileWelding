@@ -1,0 +1,33 @@
+{
+  "title": "Which Welds Belong in a Lock Outage?",
+  "topic": "Water",
+  "image": "sheet",
+  "category": "Locks & Dams",
+  "intro": "A lock rehabilitation schedule may show a single closure. The gate, sill and embedded steel can have three different access windows within it.",
+  "blocks": [
+    [
+      "h",
+      "Split the drawings by location"
+    ],
+    [
+      "p",
+      "Start with assemblies the contractor expects to move to a staging area. A removable gate or stoplog can have shop repairs, trial fit-up and separate connections after installation. Mark which work stays on the structure."
+    ],
+    [
+      "h",
+      "Record the release point"
+    ],
+    [
+      "p",
+      "For fixed components, identify when water control, access platforms and lifting operations will release the work. List who verifies the sill location and which measurements depend on removing existing steel."
+    ],
+    [
+      "h",
+      "Price inspection with the work"
+    ],
+    [
+      "p",
+      "Send the specified joint details, procedure submittals and inspection requirements with the bid. Ask the prime which work needs a witness before another assembly covers it. Carry those handoffs into the outage schedule."
+    ]
+  ]
+}

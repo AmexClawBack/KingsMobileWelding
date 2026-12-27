@@ -1,0 +1,43 @@
+export const guides = [
+  [
+    'naics-code-guide',
+    'NAICS Codes for Welding Contractors',
+    'Compare the work being purchased with the official industry descriptions before selecting a code.',
+    'Separate erection and site installation from manufacturing fabricated steel or repairing machinery. Start with the main activity, review the examples and exclusions for each candidate code and check the solicitation with the buyer. A broad trade label like welding can describe several different activities.',
+    'https://www.census.gov/naics/',
+    'Search the Census NAICS Index',
+  ],
+  [
+    'sam-gov-registration-guide',
+    'SAM.gov Registration Guide',
+    'Prepare company information for a federal registration or a prime contractor’s onboarding request.',
+    'Confirm what the prime requires. Gather your legal business name, entity records and authorized contacts. Use the official site to check for an existing entity before starting a new registration. Assign a person to track validation requests and renewal dates. Share identifiers through the contractor’s approved process.',
+    'https://sam.gov/',
+    'Open SAM.gov',
+  ],
+  [
+    'virginia-eva-supplier-registration',
+    'Virginia eVA Supplier Registration',
+    'Organize the information you need to join Virginia’s procurement system.',
+    'Check whether your company already has a vendor record. Gather registration and remittance details, assign a primary administrator and select commodity categories aligned with the work you actually bid. Confirm that notices reach the estimating team and review the contact record after staffing changes.',
+    'https://eva.virginia.gov/',
+    'Visit Virginia eVA',
+  ],
+  [
+    'virginia-swam-registration-guide',
+    'Virginia SWaM Registration Guide',
+    'Prepare a certification file for Virginia public contracting opportunities.',
+    'Review the state’s current eligibility and documentation list. Organize formation, ownership and control records, gather the requested supporting material and respond to reviewer questions through the official portal. Keep the current approval and renewal date available to estimators.',
+    'https://sbsd.virginia.gov/small-business-certification/',
+    'View Virginia SWaM Guidance',
+  ],
+].map(([slug, title, intro, body, source, action]) => ({
+  url: '/guides/' + slug + '.html',
+  type: 'guides',
+  title,
+  intro,
+  body,
+  source,
+  action,
+  image: 'rig',
+}))

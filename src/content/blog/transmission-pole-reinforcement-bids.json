@@ -1,0 +1,33 @@
+{
+  "title": "Estimating a Route of Transmission Pole Repairs",
+  "topic": "Power",
+  "image": "transmission",
+  "category": "Electric Utilities",
+  "intro": "Two poles can share a reinforcement detail and still need different crew hours. Start the estimate with a structure list and a route map.",
+  "blocks": [
+    [
+      "h",
+      "Create a line per structure"
+    ],
+    [
+      "p",
+      "Pair the asset ID with the drawing revision, plate quantity, attachment elevation and steel designation. Identify any weathering steel or existing coating requirements from the owner’s documents."
+    ],
+    [
+      "h",
+      "Separate travel from welding"
+    ],
+    [
+      "p",
+      "A group beside one access road can share staging. A remote structure may require a separate equipment move. Ask the utility contractor to identify entry points, access arrangements and the release window at each location."
+    ],
+    [
+      "h",
+      "Track exceptions"
+    ],
+    [
+      "p",
+      "Request photographs for damaged areas that differ from the typical detail. Identify who will issue a revision when conditions differ, then confirm the inspection record and finish restoration required at each pole."
+    ]
+  ]
+}
