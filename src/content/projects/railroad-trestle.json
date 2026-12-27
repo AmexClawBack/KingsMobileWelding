@@ -1,0 +1,22 @@
+{
+  "title": "Railroad Trestle Rehabilitation",
+  "topic": "Rail",
+  "image": "trestle",
+  "setting": "Chesapeake, Virginia",
+  "intro": "Kings welded H-pile splices, caps and structural bracing beneath a waterfront railroad trestle.",
+  "challenge": "The existing timber structure left little room for fit-up. Tides changed access to the steel beneath the crossing.",
+  "work": "The crew fitted the steel around the existing structure, spliced pile sections and welded the cap and brace connections in place.",
+  "detail": "bracing",
+  "services": [
+    "h-pile-splice-welding",
+    "deep-foundation-welding-support",
+    "marine-pile-splice-welding"
+  ],
+  "industries": [
+    "railroad-bridge-contractors",
+    "deep-foundation-contractors",
+    "marine-construction"
+  ],
+  "location": "Chesapeake, Virginia",
+  "status": "Completed"
+}

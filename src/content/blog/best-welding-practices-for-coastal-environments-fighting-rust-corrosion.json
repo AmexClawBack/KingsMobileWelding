@@ -1,0 +1,34 @@
+{
+  "title": "Planning for Corrosion on Coastal Steel",
+  "topic": "Marine",
+  "image": "marine",
+  "category": "Marine Construction",
+  "date": "2025-10-18",
+  "intro": "Salt exposure, wet surfaces and existing coatings complicate repair planning. Photographs of the whole assembly matter as much as close-ups of the damaged steel.",
+  "blocks": [
+    [
+      "h",
+      "Map the exposure"
+    ],
+    [
+      "p",
+      "On a waterfront structure, the steel above a splash zone can tell a different story from the steel below it. Include the location of standing water, damaged coatings and visible section loss in the condition survey."
+    ],
+    [
+      "h",
+      "Separate assessment from repair"
+    ],
+    [
+      "p",
+      "Ask the engineer to identify the repair limits and any material replacement. Record nearby connections and components that may restrict preparation, access or inspection."
+    ],
+    [
+      "h",
+      "Include coating restoration"
+    ],
+    [
+      "p",
+      "Define the boundary between steel repair and coating work in the bid. Identify who provides containment, how the surface will be released for inspection and what access remains available after the welders leave."
+    ]
+  ]
+}

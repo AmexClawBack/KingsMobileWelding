@@ -1,0 +1,122 @@
+{
+  "title": "When a Bridge Scope Calls for AWS D1.5",
+  "topic": "Bridge",
+  "image": "bridge",
+  "category": "Bridge Welding",
+  "date": "2026-08-17",
+  "intro": "An AWS D1.5 reference in the bridge documents affects more than staffing. It also changes the questions to ask about procedures, inspections and release points.",
+  "blocks": [
+    [
+      "h",
+      "What Is AWS D1.5 Bridge Welding?"
+    ],
+    [
+      "p",
+      "AWS D1.5 is commonly referenced for welding on steel bridge work. For contractors, the practical point is simple: if the project specifications, DOT requirements, engineer, inspector, or owner require AWS D1.5, the welding crew, procedure requirements, documentation, inspection plan, and field execution need to match that requirement."
+    ],
+    [
+      "p",
+      "Not every structural welding job is a bridge welding job. A welder may be qualified for AWS D1.1 structural work and still need specific bridge welding qualifications, project approval, WPS requirements, or documentation depending on the scope."
+    ],
+    [
+      "h",
+      "Bridge Repair and Remediation Work"
+    ],
+    [
+      "p",
+      "Bridge repair work often happens after inspection findings, impact damage, corrosion, movement, wear, or retrofit requirements. Contractors may need a welding subcontractor for a small repair window or a larger remediation scope involving multiple locations."
+    ],
+    [
+      "h",
+      "DOT and Infrastructure Welding Requirements"
+    ],
+    [
+      "p",
+      "DOT and public works projects can involve additional submittals, documentation, access coordination, safety requirements, inspection hold points, lane closures, night work, and project-specific welding requirements. That means the welding crew should be brought into the planning early enough to review the details, not after the closure window has already started."
+    ],
+    [
+      "h",
+      "Field Conditions That Make Bridge Welding Different"
+    ],
+    [
+      "li",
+      "Limited access under or around bridge members"
+    ],
+    [
+      "li",
+      "Night work, traffic control, and lane closure timing"
+    ],
+    [
+      "li",
+      "Weather exposure, wind, temperature, and surface preparation challenges"
+    ],
+    [
+      "li",
+      "Existing coatings, corrosion, damaged steel, or tight repair areas"
+    ],
+    [
+      "li",
+      "Inspector hold points before fit-up, during welding, or after final welds"
+    ],
+    [
+      "li",
+      "Coordination with cranes, lifts, rigging, concrete work, demolition, or other trades"
+    ],
+    [
+      "h",
+      "What to Send Before Scheduling AWS D1.5 Bridge Welders"
+    ],
+    [
+      "li",
+      "Bridge location, project name, owner, and contractor contact"
+    ],
+    [
+      "li",
+      "Drawings, weld symbols, repair details, sketches, and project specifications"
+    ],
+    [
+      "li",
+      "Required welding code, process, WPS requirements, and welder qualification requirements"
+    ],
+    [
+      "li",
+      "Material type, member size, weld size, joint detail, and surface condition"
+    ],
+    [
+      "li",
+      "Inspection requirements, CWI involvement, NDT requirements, and hold points"
+    ],
+    [
+      "li",
+      "Access method: lift, scaffold, platform, underbridge unit, barge, ladder, lane closure, or shoulder work"
+    ],
+    [
+      "li",
+      "Work hours, night work requirements, traffic control restrictions, and schedule"
+    ],
+    [
+      "li",
+      "Photos of the work area, access, bridge component, and surrounding conditions"
+    ],
+    [
+      "h",
+      "When to Bring in a Bridge Welding Subcontractor"
+    ],
+    [
+      "p",
+      "A bridge welding subcontractor can help when the prime contractor or specialty contractor needs qualified welding support for a specific portion of work without pulling internal crews away from their main production scope."
+    ],
+    [
+      "li",
+      "The project requires AWS D1.5 bridge welding support"
+    ],
+    [
+      "li",
+      "The contractor has a small welding scope but strict documentation requirements"
+    ],
+    [
+      "li",
+      "The scope includes bridge repair, remediation, expansion joints, stiffeners, diaphragms, or girder repairs"
+    ]
+  ]
+}

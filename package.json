@@ -1,0 +1,43 @@
+{
+  "name": "kings-mobile-welding",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@fontsource/barlow-semi-condensed": "^6.0.1",
+    "@fontsource/teko": "^6.0.0",
+    "axe-core": "^4.14.1",
+    "cheerio": "^1.2.0",
+    "d3-geo": "^3.1.2",
+    "fast-xml-parser": "^5.12.2",
+    "lighthouse": "^13.9.1",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1",
+    "yaml": "^2.9.1"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "preview": "node scripts/server.mjs",
+    "build": "node scripts/build.mjs",
+    "sitemap": "npm run build",
+    "check:content": "node src/content.mjs",
+    "check:links": "node tests/crawl.mjs",
+    "check:seo": "node tests/crawl.mjs",
+    "check:duplicates": "node tests/crawl.mjs",
+    "check:external": "node tests/external.mjs",
+    "test:responsive": "node tests/responsive.mjs",
+    "test:a11y": "node tests/responsive.mjs",
+    "test:performance": "node tests/performance.mjs",
+    "test:inheritance": "node tests/inheritance.mjs",
+    "check": "npm run build && npm run check:links",
+    "test": "npm run check && npm run test:inheritance && npm run test:responsive",
+    "cms:import": "node scripts/import-posts.mjs"
+  }
+}

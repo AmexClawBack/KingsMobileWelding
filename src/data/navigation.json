@@ -1,0 +1,223 @@
+{
+  "main": [
+    [
+      "Capabilities",
+      "/services/",
+      [
+        [
+          "Steel & fabrication",
+          [
+            "structural-steel-welding",
+            "structural-steel-beam-column-repair-welding",
+            "roof-steel-modifications",
+            "steel-coupon-removal",
+            "field-fabrication"
+          ]
+        ],
+        [
+          "Infrastructure",
+          [
+            "bridge-welding-remediation",
+            "deep-foundation-welding-support",
+            "h-pile-splice-welding",
+            "pipe-pile-splice-welding",
+            "casing-pipe-welding-support",
+            "hydraulic-steel-structures"
+          ]
+        ],
+        [
+          "Field support",
+          [
+            "weathering-steel-welding",
+            "supplemental-welding-crews",
+            "emergency-welding"
+          ]
+        ]
+      ]
+    ],
+    [
+      "Industries",
+      "/industries/",
+      [
+        [
+          "Infrastructure",
+          [
+            "DOT-Infrastructure",
+            "deep-foundation-contractors",
+            "marine-construction",
+            "railroad-bridge-contractors",
+            "heavy-civil",
+            "federal-military",
+            "municipal"
+          ]
+        ],
+        [
+          "Energy & water",
+          [
+            "locks-dams",
+            "hydroelectric",
+            "flood-control",
+            "water-wastewater",
+            "Solar-Utility",
+            "electric-transmission",
+            "substations",
+            "power-generation"
+          ]
+        ],
+        [
+          "Buildings & industrial",
+          [
+            "steel-fabrication-shops",
+            "Commercial-Industrial",
+            "manufacturing",
+            "data-centers",
+            "advanced-manufacturing",
+            "mechanical-hvac",
+            "facilities-maintenance"
+          ]
+        ]
+      ]
+    ],
+    [
+      "Projects",
+      "/past-performance/"
+    ],
+    [
+      "Qualifications",
+      "/qualifications/"
+    ],
+    [
+      "Company",
+      "/about.html",
+      [
+        [
+          "Company",
+          [
+            [
+              "About Kings",
+              "/about.html"
+            ],
+            [
+              "Nationwide Service Areas",
+              "/areas/"
+            ],
+            [
+              "Industry Associations",
+              "/about.html#associations"
+            ],
+            [
+              "Insights & Articles",
+              "/blog/"
+            ],
+            [
+              "Careers",
+              "/careers/"
+            ],
+            [
+              "Contact",
+              "/contact/"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "quote": [
+    "Request a Quote",
+    "/contact/"
+  ],
+  "footer": {
+    "Explore": [
+      "/services/",
+      "/industries/",
+      "/past-performance/",
+      "/areas/",
+      "/blog/"
+    ],
+    "Contractors": [
+      "/qualifications/",
+      [
+        "Safety",
+        "/safety-compliance/"
+      ],
+      [
+        "Procurement",
+        "/procurement/"
+      ],
+      [
+        "Capability Statement",
+        "/assets/docs/KMW_Capabilities_Statement.pdf"
+      ],
+      [
+        "Request Documents",
+        "/procurement/#documents"
+      ]
+    ],
+    "Company": [
+      "/about.html",
+      "/about.html#associations",
+      "/careers/",
+      "/contact/",
+      [
+        "Privacy",
+        "/privacy.html"
+      ],
+      [
+        "Terms",
+        "/terms.html"
+      ]
+    ]
+  },
+  "core": [
+    "structural-steel-welding",
+    "bridge-welding-remediation",
+    "deep-foundation-welding-support",
+    "h-pile-splice-welding",
+    "pipe-pile-splice-welding",
+    "casing-pipe-welding-support",
+    "structural-steel-beam-column-repair-welding",
+    "roof-steel-modifications",
+    "steel-coupon-removal",
+    "hydraulic-steel-structures",
+    "field-fabrication",
+    "weathering-steel-welding",
+    "supplemental-welding-crews",
+    "emergency-welding"
+  ],
+  "groups": {
+    "Infrastructure": [
+      "DOT-Infrastructure",
+      "deep-foundation-contractors",
+      "marine-construction",
+      "railroad-bridge-contractors",
+      "heavy-civil",
+      "federal-military",
+      "municipal",
+      "pile-driving-contractors",
+      "steel-pipe-piling-suppliers",
+      "heavy-transport-railcar-securement"
+    ],
+    "Energy & water": [
+      "locks-dams",
+      "hydroelectric",
+      "flood-control",
+      "water-wastewater",
+      "Solar-Utility",
+      "electric-transmission",
+      "substations",
+      "power-generation"
+    ],
+    "Buildings & industrial": [
+      "steel-fabrication-shops",
+      "Commercial-Industrial",
+      "manufacturing",
+      "data-centers",
+      "advanced-manufacturing",
+      "mechanical-hvac",
+      "facilities-maintenance",
+      "Retail-Build-Out-Companies",
+      "Signage-Structural-Systems",
+      "Waste-Industrial"
+    ]
+  }
+}

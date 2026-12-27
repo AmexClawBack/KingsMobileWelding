@@ -1,0 +1,158 @@
+{
+  "title": "Coordinating Pile Splices With Cranes & Leads",
+  "topic": "Foundations",
+  "image": "pile",
+  "category": "Deep Foundations",
+  "date": "2026-08-11",
+  "intro": "A pile splice connects two pieces of steel and two parts of the driving schedule. The welding crew needs a predictable handoff from the crane and leads.",
+  "blocks": [
+    [
+      "h",
+      "Why Coordination Matters on Pile Driving Jobs"
+    ],
+    [
+      "p",
+      "Pile driving is production-driven work. Every time the crane is holding a pile section for welding, the driving operation may be waiting. Every time the welding crew is waiting on alignment, access, material, inspection, or equipment movement, the project loses time. Good coordination keeps the work moving and reduces idle time for both sides."
+    ],
+    [
+      "li",
+      "H-pile splices or pipe pile splices during active driving"
+    ],
+    [
+      "li",
+      "Permanent casing welding or driven pile extensions"
+    ],
+    [
+      "li",
+      "Bridge, DOT, marine, railroad, or heavy civil work with inspection requirements"
+    ],
+    [
+      "li",
+      "Crane-held pile sections that need to stay aligned during welding"
+    ],
+    [
+      "li",
+      "Leads, templates, collars, gates, or other driving equipment near the weld area"
+    ],
+    [
+      "li",
+      "Night work, traffic control, barge work, tide restrictions, or limited access windows"
+    ],
+    [
+      "li",
+      "Multiple pile locations where the same setup has to repeat efficiently"
+    ],
+    [
+      "h",
+      "Before Welding Starts: The Pre-Work Coordination"
+    ],
+    [
+      "p",
+      "A pile welding crew should know the plan before the pile is hanging. That means reviewing the pile type, splice detail, weld requirements, inspection requirements, access, safety plan, and sequence before the crane, leads, and driving crew are committed to a hold."
+    ],
+    [
+      "li",
+      "Who is directing the pile alignment and fit-up"
+    ],
+    [
+      "li",
+      "Where the welding crew will stand or work from"
+    ],
+    [
+      "li",
+      "Whether work is from grade, lift, scaffold, template, barge, trestle, or platform"
+    ],
+    [
+      "li",
+      "How the crane will hold or support the pile section during welding"
+    ],
+    [
+      "li",
+      "How leads, hammer, rigging, and templates will be positioned during welding"
+    ],
+    [
+      "li",
+      "Whether the inspector needs a hold point before, during, or after welding"
+    ],
+    [
+      "li",
+      "What fire watch, hot work permits, ventilation, fall protection, lighting, and access controls are required"
+    ],
+    [
+      "h",
+      "Coordinating With the Crane Operator"
+    ],
+    [
+      "p",
+      "The crane operator is a major part of the welding plan. If the pile section is being held, supported, or positioned with the crane, the welder cannot treat it like a fixed shop assembly. The crew needs clear communication for lift movement, rotation, alignment, stopping points, and when the pile can or cannot move."
+    ],
+    [
+      "p",
+      "Before welding, the contractor should establish a clear chain of command. The welder should not be receiving conflicting directions from multiple people while the pile is suspended or partially supported. The foreman, rigger, and operator should know when the pile needs to stay still for tacking, fit-up, welding, cooling, inspection, or repositioning."
+    ],
+    [
+      "h",
+      "Working Around Leads, Hammers and Driving Equipment"
+    ],
+    [
+      "p",
+      "Leads, hammers, templates, clamps, collars, and gates can limit access to the splice. They may also block one side of the joint, reduce the room available for the welder, or force the crew to work from a lift, platform, barge, or awkward position."
+    ],
+    [
+      "p",
+      "That is why access planning should happen before production. The welding crew needs to know whether the joint can be reached all the way around, whether any equipment needs to be moved, whether the weld will be made in sections, and whether the pile can be rotated or repositioned safely under contractor direction."
+    ],
+    [
+      "h",
+      "Fit-Up and Alignment During Pile Splicing"
+    ],
+    [
+      "p",
+      "Fit-up is one of the biggest coordination points between the welding crew and the pile driving crew. The crane, leads, pile crew, and welding crew may all be involved in getting the pile sections aligned before tacking or welding."
+    ],
+    [
+      "li",
+      "Checking pile section alignment before tacking"
+    ],
+    [
+      "li",
+      "Holding or supporting the upper section while fit-up is completed"
+    ],
+    [
+      "li",
+      "Confirming splice plate, backing, bevel, or joint details match the drawings"
+    ],
+    [
+      "li",
+      "Cleaning mill scale, coatings, rust, water, mud, or contaminants from the weld area"
+    ],
+    [
+      "li",
+      "Making sure the weld area is accessible before the crew commits to the final position"
+    ],
+    [
+      "li",
+      "Coordinating inspection before the pile is driven further"
+    ],
+    [
+      "h",
+      "Production Rhythm: Welding Without Stopping the Job"
+    ],
+    [
+      "p",
+      "The goal is not just to make the weld. The goal is to make the weld without wrecking the production rhythm. On some jobs, the welding crew may move from pile to pile while the driving crew sequences material, sets the next pile, or shifts equipment. On other jobs, the crane may be tied up until the weld is complete."
+    ],
+    [
+      "h",
+      "Inspection and Documentation Coordination"
+    ],
+    [
+      "p",
+      "Bridge, DOT, railroad, marine, and heavy civil projects may require inspection, documentation, welding procedures, welder qualification records, or project-specific submittals. That has to be coordinated before the welding crew shows up."
+    ],
+    [
+      "p",
+      "If a CWI, DOT inspector, owner’s representative, or engineer needs to look at fit-up or final welds, the contractor should confirm the hold points. This prevents the crew from welding something that has to be stopped, reopened, delayed, or reworked because the inspection sequence was not clear."
+    ]
+  ]
+}

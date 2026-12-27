@@ -1,0 +1,26 @@
+{
+  "title": "AWS D1.1:2025 and Your Bid Documents",
+  "topic": "Steel",
+  "image": "steel",
+  "category": "Welding Qualifications",
+  "date": "2025-10-14",
+  "intro": "A reference to AWS D1.1 without an edition can leave the fabricator, erector and inspector pricing different assumptions. Resolve that question before issuing the steel package.",
+  "blocks": [
+    [
+      "h",
+      "Confirm the edition"
+    ],
+    [
+      "p",
+      "Locate the reference in the general notes, the steel specification and any agency supplements. If they disagree, record the question for the engineer before assuming the latest edition controls."
+    ],
+    [
+      "h",
+      "Compare the subcontract scope"
+    ],
+    [
+      "p",
+      "Ask the fabricator and field crew to identify which welding procedures, material records and inspection submissions they included. Track revisions with the bid so later changes can be priced explicitly."
+    ]
+  ]
+}

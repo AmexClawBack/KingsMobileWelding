@@ -1,0 +1,20 @@
+{
+  "name": "Kings Mobile Welding, LLC",
+  "brand": "Kings Mobile Welding",
+  "url": "https://www.kingsmobilewelding.com",
+  "city": "Newport News",
+  "state": "Virginia",
+  "phone": "757-231-6809",
+  "email": "DillonKing@kingsmobilewelding.com",
+  "coverage": "Serving All 50 States",
+  "availability": "Available nationwide for every project type, size and duration.",
+  "social": {
+    "LinkedIn": "https://www.linkedin.com/company/kings-mobile-welding",
+    "Instagram": "https://www.instagram.com/kingsmobilewelding",
+    "Facebook": "https://www.facebook.com/p/Kings-Mobile-Welding-61572979167213"
+  },
+  "analytics": "G-40G6PQSXY3",
+  "form": "https://formspree.io/f/mwprebdr",
+  "announcement": "",
+  "logo": "/assets/img/kings.webp"
+}

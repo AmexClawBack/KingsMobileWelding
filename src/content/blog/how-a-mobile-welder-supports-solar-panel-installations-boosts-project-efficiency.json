@@ -1,0 +1,26 @@
+{
+  "title": "How Mobile Welders Support Solar Installation",
+  "topic": "Steel",
+  "image": "solar",
+  "category": "Renewable Energy",
+  "date": "2025-10-28",
+  "intro": "Solar crews encounter steel changes at both ends of a project, from driven supports in the field to existing joists beneath a rooftop array.",
+  "blocks": [
+    [
+      "h",
+      "Identify adjustments early"
+    ],
+    [
+      "p",
+      "On a rooftop, send the array layout with existing framing measurements. On a ground mount, flag pile elevations that differ from the drawings. Ask the engineer for the applicable repair detail before scheduling a field change."
+    ],
+    [
+      "h",
+      "Document the handoff"
+    ],
+    [
+      "p",
+      "Record the member or pile identifier, revision and photographs with each repair. Coordinate release to the racking or roofing crew with the inspection team."
+    ]
+  ]
+}

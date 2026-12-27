@@ -1,0 +1,106 @@
+{
+  "title": "Bringing New Welders Up to Production Speed",
+  "topic": "Industrial",
+  "image": "field",
+  "category": "Contractor Resources",
+  "date": "2025-09-27",
+  "intro": "A new welder may know how to make the joint and still need time to learn the shop’s fixtures, sequence and inspection handoff.",
+  "blocks": [
+    [
+      "h",
+      "Why the Skill Gap Is Real (and Growing)"
+    ],
+    [
+      "li",
+      "Blueprint fluency: finding weld symbols, datums, notes, and revisions quickly."
+    ],
+    [
+      "li",
+      "Fit-up discipline: gap control, tack size/spacing, fixture use, and sequence."
+    ],
+    [
+      "li",
+      "Process nuance: switching between MIG, TIG, and FCAW on carbon, stainless, and aluminum; understanding parameter windows that actually hit takt."
+    ],
+    [
+      "li",
+      "Heat input & distortion control: back-step, stitch patterns, and clamping that keep parts in tolerance—especially for stainless sanitary welding and aluminum TIG."
+    ],
+    [
+      "li",
+      "Inspection readiness: practical AWS D1.1 visual acceptance basics to reduce findings and rework."
+    ],
+    [
+      "h",
+      "The Hidden Cost of “They’ll Figure It Out”"
+    ],
+    [
+      "li",
+      "Senior welders become ad-hoc trainers, starving critical cells."
+    ],
+    [
+      "li",
+      "Rework creeps up: grind-outs, re-tacks, and out-of-tolerance assemblies."
+    ],
+    [
+      "h",
+      "Modular Training Blocks"
+    ],
+    [
+      "li",
+      "Realistic parameter windows for carbon, stainless, aluminum"
+    ],
+    [
+      "li",
+      "Wire/rod selection, travel speed, and gun/torch angles"
+    ],
+    [
+      "li",
+      "Root/fill/cap consistency and visual acceptance"
+    ],
+    [
+      "li",
+      "Symbols and callouts that matter to production"
+    ],
+    [
+      "li",
+      "Building, squaring, and leveling assemblies to print"
+    ],
+    [
+      "li",
+      "Fixture setup, gap control, and tack planning"
+    ],
+    [
+      "li",
+      "Measuring strategies that speed first-article"
+    ],
+    [
+      "li",
+      "Stitch/back-step patterns, sequencing, and fixturing"
+    ],
+    [
+      "h",
+      "Results You Can Expect"
+    ],
+    [
+      "li",
+      "Faster ramp-up: new hires move from “helper” to “independent” weeks sooner."
+    ],
+    [
+      "li",
+      "Less rework: better prep and symbol literacy reduce grind-outs and rejects."
+    ],
+    [
+      "h",
+      "How to Start—With Minimal Disruption"
+    ],
+    [
+      "li",
+      "Schedule short, high-impact blocks. 2–4 hour sessions during natural lulls or shift overlaps."
+    ],
+    [
+      "li",
+      "Measure what matters. Track first-pass yield, takt adherence, and rework hours before/after."
+    ]
+  ]
+}

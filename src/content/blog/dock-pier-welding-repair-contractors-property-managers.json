@@ -1,0 +1,150 @@
+{
+  "title": "Assessing Steel Repairs at Docks & Piers",
+  "topic": "Marine",
+  "image": "marine",
+  "category": "Marine Construction",
+  "date": "2026-07-14",
+  "intro": "A dock repair estimate depends on how the crew can reach the damaged steel. Water levels, berth traffic and the condition of adjacent members can all affect the work.",
+  "blocks": [
+    [
+      "h",
+      "Common Signs a Dock or Pier Needs Welding Repair"
+    ],
+    [
+      "p",
+      "Waterfront steel is exposed to moisture, salt, changing water levels, vessel traffic, debris, vibration, equipment impact, and areas that can be difficult to inspect or maintain. Damage may develop gradually, but visible warning signs should not be ignored."
+    ],
+    [
+      "li",
+      "Cracked, broken, or separated welds"
+    ],
+    [
+      "li",
+      "Loose brackets, connection plates, or support frames"
+    ],
+    [
+      "li",
+      "Heavy rust, pitting, flaking steel, or visible section loss"
+    ],
+    [
+      "li",
+      "Bent or impact-damaged braces, plates, rails, or frames"
+    ],
+    [
+      "li",
+      "Deteriorated dock ladders, handrails, guardrails, and platforms"
+    ],
+    [
+      "li",
+      "Detached or damaged cross-bracing"
+    ],
+    [
+      "li",
+      "Movement around previously repaired connections"
+    ],
+    [
+      "h",
+      "Dock and Pier Components That Commonly Require Field Welding"
+    ],
+    [
+      "li",
+      "Steel dock and pier framing"
+    ],
+    [
+      "li",
+      "Cross-bracing and lateral bracing"
+    ],
+    [
+      "li",
+      "Connection plates, clips, brackets, and stiffeners"
+    ],
+    [
+      "li",
+      "Steel pile attachments and pile-supported framing"
+    ],
+    [
+      "li",
+      "Fender-system and dock-protection steel"
+    ],
+    [
+      "li",
+      "Gangway supports and landing frames"
+    ],
+    [
+      "li",
+      "Dock ladders and fixed ladders"
+    ],
+    [
+      "li",
+      "Handrails, guardrails, stairs, and access platforms"
+    ],
+    [
+      "h",
+      "Why Welding Directly Over Corrosion May Not Be a Proper Repair"
+    ],
+    [
+      "p",
+      "A weld is only as dependable as the steel receiving it. Waterfront corrosion can reduce a plate or structural member to a fraction of its original thickness even when the surrounding area still appears usable."
+    ],
+    [
+      "li",
+      "Removing coatings, rust, marine growth, and damaged weld metal"
+    ],
+    [
+      "li",
+      "Grinding or carbon arc gouging back to sound material"
+    ],
+    [
+      "li",
+      "Checking the remaining material thickness"
+    ],
+    [
+      "li",
+      "Removing and replacing a deteriorated component"
+    ],
+    [
+      "li",
+      "Installing a reinforcement plate, bracket, clip, or stiffener"
+    ],
+    [
+      "li",
+      "Following an engineer-approved repair detail"
+    ],
+    [
+      "li",
+      "Restoring the specified protective coating after welding"
+    ],
+    [
+      "h",
+      "What to Send Before Requesting a Dock or Pier Welding Quote"
+    ],
+    [
+      "p",
+      "The fastest way to receive accurate pricing is to provide enough information for the welding contractor to understand the damaged steel, repair detail, site access, safety requirements, and work window."
+    ],
+    [
+      "h",
+      "Drawings, Inspection Reports, and Repair Details"
+    ],
+    [
+      "p",
+      "Provide structural drawings, repair sketches, weld symbols, inspection reports, owner specifications, or engineer details. Clearly state whether the repair has already been designed or whether the team is still investigating the condition."
+    ],
+    [
+      "h",
+      "Steel Sizes and Material Information"
+    ],
+    [
+      "p",
+      "Identify the plate thickness, angle size, channel size, pipe diameter, wall thickness, structural member size, and coating system when known. This information helps determine material needs, joint preparation, consumable selection, and fabrication requirements."
+    ],
+    [
+      "h",
+      "Tide, Water, and Operating Restrictions"
+    ],
+    [
+      "p",
+      "Note tide windows, water elevations, vessel traffic, wakes, marina activity, terminal operations, shutdown periods, noise restrictions, and available work hours."
+    ]
+  ]
+}

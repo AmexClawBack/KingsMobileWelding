@@ -1,0 +1,134 @@
+{
+  "title": "Where AWS D1.1 Applies on DOT Projects",
+  "topic": "Bridge",
+  "image": "bridge",
+  "category": "Welding Qualifications",
+  "date": "2026-01-27",
+  "intro": "A DOT contract can reference different welding requirements for bridge steel and ancillary structures. Review the notes against the actual components before pricing.",
+  "blocks": [
+    [
+      "h",
+      "Planning the work"
+    ],
+    [
+      "p",
+      "This guide breaks down how AWS D1.1 typically shows up on DOT jobs, when DOT work actually requires bridge-specific code (AWS D1.5), and what documentation + execution standards are most often expected in the field."
+    ],
+    [
+      "h",
+      "First: DOT welding isn’t “one code”"
+    ],
+    [
+      "li",
+      "Contract documents (plans/specs, special provisions, notes)"
+    ],
+    [
+      "li",
+      "State DOT standard specs (ex: VDOT specs for Virginia projects)"
+    ],
+    [
+      "li",
+      "National references (AASHTO specs and AWS structural welding codes)"
+    ],
+    [
+      "li",
+      "Project QC/QA and inspection requirements"
+    ],
+    [
+      "p",
+      "On bridges and primary structural steel, DOT work commonly points to the AASHTO/AWS Bridge Welding Code (AWS D1.5) rather than AWS D1.1. The FHWA’s Bridge Welding Reference Manual specifically explains how highway structures rely on AASHTO/AWS D1.5 and how it relates to AWS D1.1."
+    ],
+    [
+      "li",
+      "AWS D1.1 is the general “structural steel” code used across many industries."
+    ],
+    [
+      "li",
+      "AWS D1.5 is the bridge-focused code used for welded bridges/components designed to AASHTO/AREMA requirements."
+    ],
+    [
+      "h",
+      "Where AWS D1.1 shows up on DOT projects"
+    ],
+    [
+      "li",
+      "Miscellaneous steel packages on DOT jobs"
+    ],
+    [
+      "li",
+      "Temporary works and support frames (if allowed by specs)"
+    ],
+    [
+      "li",
+      "Field modifications/repairs to structural items that are governed by D1.1 in the contract"
+    ],
+    [
+      "li",
+      "Fabrication or site welding on structures that fall under general structural steel requirements"
+    ],
+    [
+      "li",
+      "AWS D1.4 is used for reinforcing steel welding when permitted by the design/specs."
+    ],
+    [
+      "h",
+      "When it’s NOT AWS D1.1: bridge work often triggers AWS D1.5"
+    ],
+    [
+      "li",
+      "bridge girders / bridge components"
+    ],
+    [
+      "li",
+      "structural bridge repairs governed by bridge specs"
+    ],
+    [
+      "li",
+      "bridge fabrication requirements called out in DOT documents"
+    ],
+    [
+      "p",
+      "you’ll very often be under AWS D1.5, not D1.1. DOT training/inspection materials commonly reference AASHTO/AWS D1.5 for bridge welding conformance."
+    ],
+    [
+      "h",
+      "Welding procedures: WPS (and sometimes PQR)"
+    ],
+    [
+      "p",
+      "A WPS (Welding Procedure Specification) is the document the welder follows to produce code-compliant welds."
+    ],
+    [
+      "li",
+      "The WPS on site (current revision, signed, legible)"
+    ],
+    [
+      "h",
+      "Welder performance qualification (WPQ)"
+    ],
+    [
+      "li",
+      "the process (SMAW/FCAW/GMAW, etc.)"
+    ],
+    [
+      "li",
+      "the position (1G/2G/3G/4G…)"
+    ],
+    [
+      "li",
+      "the joint type and thickness range (per code/spec)"
+    ],
+    [
+      "h",
+      "Material and filler control"
+    ],
+    [
+      "li",
+      "base metal identification (including coatings like galvanizing, when applicable)"
+    ],
+    [
+      "li",
+      "preheat/interpass requirements as written in the WPS (and sometimes contract notes)"
+    ]
+  ]
+}

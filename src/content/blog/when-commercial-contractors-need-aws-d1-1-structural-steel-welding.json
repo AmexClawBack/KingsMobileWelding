@@ -1,0 +1,194 @@
+{
+  "title": "When Commercial Contractors Need AWS D1.1",
+  "topic": "Steel",
+  "image": "frame",
+  "category": "Structural Steel",
+  "date": "2026-07-29",
+  "intro": "Commercial steel work may be divided between an erector, a shop and a field repair crew. Establish who will supply the qualifications for each connection.",
+  "blocks": [
+    [
+      "h",
+      "Planning the work"
+    ],
+    [
+      "p",
+      "When the work involves structural steel, commercial contractors should not treat it like a quick weld repair. The applicable drawings, specifications, weld symbols, inspection requirements, and code requirements need to be reviewed before the welding crew mobilizes."
+    ],
+    [
+      "h",
+      "What Is AWS D1.1 Structural Steel Welding?"
+    ],
+    [
+      "p",
+      "For contractors, AWS D1.1 matters because it helps define how the welding should be performed, qualified, inspected, and documented when the project requires it."
+    ],
+    [
+      "li",
+      "Weld symbols and detail requirements"
+    ],
+    [
+      "li",
+      "Welding Procedure Specifications when required"
+    ],
+    [
+      "li",
+      "Welder qualification information when required"
+    ],
+    [
+      "li",
+      "Preheat or material-specific requirements"
+    ],
+    [
+      "li",
+      "Inspection and acceptance criteria"
+    ],
+    [
+      "li",
+      "Coordination with engineer, owner, inspector, or QA/QC team"
+    ],
+    [
+      "h",
+      "Commercial Field Modifications and Fit-Up Issues"
+    ],
+    [
+      "p",
+      "Many structural welding calls happen after a field condition does not match the plan. Steel may arrive slightly off, existing framing may be different than expected, or a connection may need to be adjusted to keep the project moving."
+    ],
+    [
+      "li",
+      "Steel that does not align during installation"
+    ],
+    [
+      "li",
+      "Existing columns, beams, or embeds that need modification"
+    ],
+    [
+      "li",
+      "Field-drilled or field-cut steel that needs reinforcement"
+    ],
+    [
+      "li",
+      "Connections that need plates, angles, stiffeners, or tabs added"
+    ],
+    [
+      "li",
+      "Support steel for mechanical, electrical, or rooftop equipment"
+    ],
+    [
+      "li",
+      "Owner or engineer-directed changes after demolition reveals hidden conditions"
+    ],
+    [
+      "p",
+      "Field changes should be documented and reviewed by the project team before welding begins, especially when the detail affects structural capacity or inspection requirements."
+    ],
+    [
+      "h",
+      "Beam, Column, and Structural Steel Repair Welding"
+    ],
+    [
+      "p",
+      "Beams and columns are among the most important structural elements on a commercial project. Welding repairs to beams, columns, HSS members, plates, stiffeners, or connection points should be handled carefully and reviewed against the drawings and specifications."
+    ],
+    [
+      "li",
+      "Damaged structural steel"
+    ],
+    [
+      "li",
+      "Column extensions or modifications"
+    ],
+    [
+      "li",
+      "Stiffener installation"
+    ],
+    [
+      "li",
+      "Connection plate repairs"
+    ],
+    [
+      "li",
+      "Reinforcement plates"
+    ],
+    [
+      "li",
+      "Owner or engineer-directed structural repairs"
+    ],
+    [
+      "h",
+      "Steel Joist Repair and Reinforcement Welding"
+    ],
+    [
+      "p",
+      "Commercial buildings often require joist repairs or reinforcement when rooftop equipment is added, openings are changed, loads are modified, or damaged steel is discovered. Joist welding should be based on the engineer’s detail, manufacturer guidance, or project specification."
+    ],
+    [
+      "li",
+      "Joist chord reinforcement"
+    ],
+    [
+      "li",
+      "Web member repairs"
+    ],
+    [
+      "li",
+      "Support plate welding"
+    ],
+    [
+      "li",
+      "RTU or mechanical support steel"
+    ],
+    [
+      "li",
+      "Field modifications tied to equipment installation"
+    ],
+    [
+      "li",
+      "Repairs after damage, cutting, or demolition work"
+    ],
+    [
+      "h",
+      "Embed Plates, Base Plates, and Anchor Rod Welding"
+    ],
+    [
+      "p",
+      "Embed plates, base plates, and anchor rods are common on commercial projects. They may be tied to handrails, ladders, platforms, supports, equipment frames, stairs, canopies, storefront steel, and structural connections."
+    ],
+    [
+      "li",
+      "Embed plates need welded attachments"
+    ],
+    [
+      "li",
+      "Base plates need modification or reinforcement"
+    ],
+    [
+      "li",
+      "Anchor rod layouts conflict with steel details"
+    ],
+    [
+      "li",
+      "Support brackets or plates need field fitting"
+    ],
+    [
+      "li",
+      "Handrail, stair, platform, ladder, or access steel details change"
+    ],
+    [
+      "li",
+      "Existing steel needs repair before new steel is installed"
+    ],
+    [
+      "h",
+      "Commercial Welding vs. Structural Steel Welding"
+    ],
+    [
+      "p",
+      "Commercial welding is a broad category. It may include railings, gates, brackets, small repairs, tenant improvements, equipment supports, access steel, dock plates, stairs, ladders, and facility maintenance."
+    ],
+    [
+      "p",
+      "Structural steel welding is more specific. It usually involves steel that affects the building, equipment support, load path, access safety, or engineered details. When the work is structural, the project team should confirm whether AWS D1.1, project specifications, inspection requirements, or engineer review apply."
+    ]
+  ]
+}

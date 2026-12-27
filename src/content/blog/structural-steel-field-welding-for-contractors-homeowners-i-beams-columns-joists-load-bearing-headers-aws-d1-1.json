@@ -1,0 +1,54 @@
+{
+  "title": "Field Welding for Beams, Columns & Headers",
+  "topic": "Steel",
+  "image": "girder",
+  "category": "Structural Steel",
+  "date": "2025-10-15",
+  "intro": "A wider opening can change where beams, columns and headers meet. Start with the engineer’s framing plan and verify what the crew can reach on site.",
+  "blocks": [
+    [
+      "h",
+      "Beams & Columns"
+    ],
+    [
+      "li",
+      "Fit-up, tack-out, and weld-out of moment, seat, and splice connections"
+    ],
+    [
+      "li",
+      "Base-plate and anchor-bolt welding, alignment, and reinforcement"
+    ],
+    [
+      "h",
+      "Load-Bearing Headers & Wide-Span Beams"
+    ],
+    [
+      "li",
+      "Header-to-column plates for wall removals"
+    ],
+    [
+      "li",
+      "Bearing stiffeners, hangers, and plates for load transfer"
+    ],
+    [
+      "li",
+      "Angle or tube headers integrated with LVL or wood framing"
+    ],
+    [
+      "h",
+      "Residential Steel Fabrication & Custom Frames"
+    ],
+    [
+      "li",
+      "Porch and deck supports"
+    ],
+    [
+      "li",
+      "Basement and garage column bases"
+    ],
+    [
+      "li",
+      "Canopy or awning frames"
+    ]
+  ]
+}

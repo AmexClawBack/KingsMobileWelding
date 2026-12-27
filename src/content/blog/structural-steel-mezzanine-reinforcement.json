@@ -1,0 +1,66 @@
+{
+  "title": "Reinforcing an Existing Steel Mezzanine",
+  "topic": "Steel",
+  "image": "girder",
+  "category": "Structural Steel",
+  "date": "2026-08-28",
+  "intro": "A new production line or storage layout can change the use of a mezzanine. The structural review determines where support steel needs to be added.",
+  "blocks": [
+    [
+      "h",
+      "HSS Steel Support Columns"
+    ],
+    [
+      "p",
+      "Field work can include verifying the actual height from finished floor to beam, checking fit-up, cutting HSS columns to field dimensions, plumbing the columns, aligning cap plates, coordinating temporary support and installing the required field-welded or bolted connections. Existing buildings rarely match drawings perfectly, so careful field verification before fabrication is one of the most important parts of mezzanine support column installation."
+    ],
+    [
+      "h",
+      "Base Plates, Anchor Rods and Foundations"
+    ],
+    [
+      "p",
+      "Typical components can include F1554 anchor rods, cast-in-place anchor rods, base plates, reinforcing steel, concrete footing coordination and anchor bolt templates. Anchor bolt positioning matters because the column base plate holes need to match the installed anchor rods. A small layout problem at the footing can create major fit-up problems when the steel arrives."
+    ],
+    [
+      "h",
+      "Structural Steel Connections for Mezzanine Reinforcement"
+    ],
+    [
+      "p",
+      "Mezzanine reinforcement usually includes more than just a beam and two posts. The connection details are what tie the new steel system together and allow the engineer-designed load path to work. Typical details may include shear tabs, cap plates, stiffener plates, bolted connections, beam-to-column connections, welded connection plates and welding to existing structural steel when specified."
+    ],
+    [
+      "h",
+      "Installing a 20-Foot Steel Beam Inside an Existing Building"
+    ],
+    [
+      "p",
+      "Installing a 20-foot steel beam inside an existing building is very different from setting steel on a new construction site. Cranes, telehandlers and large forklifts may not be able to enter the building. Door openings, ceiling heights, existing walls, finished floors, utilities, sprinkler lines, ductwork, electrical systems and active operations can all affect how the beam is moved, positioned and lifted."
+    ],
+    [
+      "h",
+      "Field Fabrication and Fit-Up"
+    ],
+    [
+      "p",
+      "Existing structures often require a field-first mindset. A commercial mezzanine may have uneven floors, out-of-square framing, existing columns, low clearances, hidden obstructions or as-built dimensions that vary from the drawings. That is why field verification before cutting, drilling or welding is so important."
+    ],
+    [
+      "h",
+      "Structural Steel Welding"
+    ],
+    [
+      "p",
+      "Field structural steel welding for beams, columns, plates, connections, reinforcement and commercial/industrial steel work."
+    ],
+    [
+      "h",
+      "Beam & Column Repair"
+    ],
+    [
+      "p",
+      "Structural steel beam and column repair welding, reinforcement and field modifications from engineered details."
+    ]
+  ]
+}

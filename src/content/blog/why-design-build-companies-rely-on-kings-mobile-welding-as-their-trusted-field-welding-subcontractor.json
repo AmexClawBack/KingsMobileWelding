@@ -1,0 +1,26 @@
+{
+  "title": "Field Welding for Design-Build Teams",
+  "topic": "Industrial",
+  "image": "rig",
+  "category": "Contractor Resources",
+  "date": "2025-11-11",
+  "intro": "Design-build teams can identify likely field welds before every detail is final. Separating assumptions from released work helps avoid pricing the same connection twice.",
+  "blocks": [
+    [
+      "h",
+      "Define the interfaces"
+    ],
+    [
+      "p",
+      "Identify who measures existing steel, supplies the connection material and owns access equipment. Put those responsibilities beside the member schedule so changes reach the right trade."
+    ],
+    [
+      "h",
+      "Track field changes"
+    ],
+    [
+      "p",
+      "Keep the original detail with the approved revision. A dated photo and a piece mark help the design team distinguish a single fit-up issue from a repeated condition."
+    ]
+  ]
+}

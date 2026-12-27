@@ -1,0 +1,98 @@
+{
+  "title": "NCDOT Bridge-Certified Welders & AWS D1.5",
+  "topic": "Bridge",
+  "image": "bridge",
+  "category": "Welding Qualifications",
+  "date": "2026-04-24",
+  "intro": "On a North Carolina bridge bid, check both the welding code in the contract and the DOT’s welder documentation requirements. Kings has NCDOT bridge-certified welders available for these packages.",
+  "blocks": [
+    [
+      "h",
+      "What AWS D1.5 means on a bridge project"
+    ],
+    [
+      "p",
+      "Contractors commonly encounter AWS D1.5 requirements on bridge repairs, remediation work, expansion joints, structural steel modifications, stiffeners, diaphragms, connection steel, bearing-area work, support steel, and other bridge components identified by the project."
+    ],
+    [
+      "h",
+      "AWS D1.5"
+    ],
+    [
+      "p",
+      "The bridge welding code used when incorporated by the project. It addresses welding procedures, workmanship, qualification, inspection, and other bridge-welding requirements."
+    ],
+    [
+      "h",
+      "AWS D1.5 bridge welding vs. AWS D1.1 structural welding"
+    ],
+    [
+      "p",
+      "AWS D1.1 and AWS D1.5 both govern structural welding, but they serve different applications. AWS D1.1 is commonly used for structural steel in buildings, frames, supports, platforms, towers, and many general structural scopes. AWS D1.5 is bridge-specific when the project invokes it."
+    ],
+    [
+      "p",
+      "On a transportation project, different steel within the same overall job may not necessarily fall under the same welding code. Bridge components may be controlled by AWS D1.5 while other project steel can fall under another specification. The drawings and specifications should be reviewed before pricing or scheduling."
+    ],
+    [
+      "h",
+      "North Carolina bridge welding and NCDOT work"
+    ],
+    [
+      "p",
+      "That can be particularly useful for primes that need supplemental welding manpower for short-duration work, remote bridge locations, punch-list welding, field repairs, expansion joints, pile splices, or work that does not justify relocating a larger in-house welding crew."
+    ],
+    [
+      "h",
+      "Bridge repair and remediation welding"
+    ],
+    [
+      "p",
+      "Bridge repair welding may involve damaged or deficient steel, retrofit plates, stiffeners, diaphragms, connections, supports, expansion-joint components, or other project-specific repair details. Those repairs are typically controlled by engineer-, owner-, DOT-, or contractor-approved details."
+    ],
+    [
+      "h",
+      "Bridge expansion joint welding"
+    ],
+    [
+      "p",
+      "Expansion-joint work is often schedule-sensitive because it can be tied to deck repairs, lane closures, concrete placement, traffic-control windows, and inspection sequencing. The welding crew may have a narrow window between demolition, fit-up, inspection, and the next operation."
+    ],
+    [
+      "h",
+      "Why field conditions matter on bridge welding"
+    ],
+    [
+      "li",
+      "Night or off-hour work windows"
+    ],
+    [
+      "li",
+      "Lane closures and traffic-control restrictions"
+    ],
+    [
+      "li",
+      "Limited lift, crane, under-bridge, or scaffold access"
+    ],
+    [
+      "li",
+      "Weather exposure and temperature control"
+    ],
+    [
+      "li",
+      "Coating removal, surface preparation, and containment"
+    ],
+    [
+      "li",
+      "Inspection hold points and NDT sequencing"
+    ],
+    [
+      "li",
+      "Existing steel condition and fit-up limitations"
+    ],
+    [
+      "li",
+      "Coordination with concrete, demolition, pile-driving, or erection crews"
+    ]
+  ]
+}

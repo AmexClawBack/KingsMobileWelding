@@ -1,0 +1,19 @@
+{
+  "title": "Bridge Expansion Joint Rehabilitation",
+  "topic": "Bridge",
+  "image": "bridge",
+  "setting": "Active roadway",
+  "intro": "Kings supported an elastomeric expansion dam repair during a night work window.",
+  "challenge": "Access, hot work and inspection had to fit within the bridge contractor’s traffic sequence.",
+  "work": "The field crew coordinated with the bridge contractor and performed AWS D1.5 welding on the expansion joint steel at night.",
+  "detail": "joint",
+  "services": [
+    "bridge-expansion-joint-welding",
+    "bridge-welding-remediation"
+  ],
+  "industries": [
+    "DOT-Infrastructure"
+  ],
+  "location": "",
+  "status": "Completed"
+}

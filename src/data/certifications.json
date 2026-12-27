@@ -1,0 +1,27 @@
+[
+  [
+    "beam",
+    "AWS D1.1",
+    "Structural"
+  ],
+  [
+    "bridge",
+    "AWS D1.5",
+    "Bridge"
+  ],
+  [
+    "helmet",
+    "NCDOT",
+    "Certified"
+  ],
+  [
+    "road",
+    "VDOT Prequalified",
+    "Subcontractor Only"
+  ],
+  [
+    "state",
+    "Virginia SWaM",
+    "Certified"
+  ]
+]

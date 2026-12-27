@@ -1,0 +1,114 @@
+{
+  "title": "Virginia DOT Bridge Welding & Pile Splicing",
+  "topic": "Bridge",
+  "image": "rig",
+  "category": "Bridge Welding",
+  "date": "2026-02-23",
+  "intro": "Virginia bridge plans can separate structural repairs above deck from pile work below. Review each package for welder documentation and inspection requirements.",
+  "blocks": [
+    [
+      "h",
+      "H-Pile Tip Welding"
+    ],
+    [
+      "p",
+      "Installation of heavy-duty H-pile tips requires consistent weld quality to withstand driving forces and long-term structural loads within bridge foundations."
+    ],
+    [
+      "h",
+      "Carbon Arc Gouging for Full Penetration Pile Splice Welding"
+    ],
+    [
+      "li",
+      "Create proper root openings for full penetration welds"
+    ],
+    [
+      "li",
+      "Remove backing material or defective weld metal"
+    ],
+    [
+      "li",
+      "Prepare connections for inspection-ready rewelding"
+    ],
+    [
+      "h",
+      "Pipe Pile Splice Welding"
+    ],
+    [
+      "p",
+      "Pipe pile welding requires proper fit-up and structural welding technique to maintain load capacity in bridge foundations and marine environments."
+    ],
+    [
+      "h",
+      "Full Penetration Bridge Welding & Back Gouging Procedures (AWS D1.5)"
+    ],
+    [
+      "li",
+      "Carbon arc back gouging for CJP weld preparation"
+    ],
+    [
+      "li",
+      "Joint preparation for UT or MT inspection requirements"
+    ],
+    [
+      "li",
+      "Structural welding procedures aligned with AWS D1.5 bridge standards"
+    ],
+    [
+      "h",
+      "Bridge Maintenance and Repair Welding Across Virginia"
+    ],
+    [
+      "li",
+      "Bearing pad welding and retrofit installation"
+    ],
+    [
+      "li",
+      "Structural reinforcement plates and stiffeners"
+    ],
+    [
+      "li",
+      "Girder repairs and miscellaneous structural welding"
+    ],
+    [
+      "li",
+      "Guardrail and safety barrier welding"
+    ],
+    [
+      "li",
+      "Carbon arc gouging for weld removal and repair preparation"
+    ],
+    [
+      "li",
+      "Retrofit welding for infrastructure upgrades"
+    ],
+    [
+      "h",
+      "Miscellaneous Bridge Welding Support for Heavy Civil Contractors"
+    ],
+    [
+      "li",
+      "Temporary erection steel"
+    ],
+    [
+      "li",
+      "Access platforms and maintenance structures"
+    ],
+    [
+      "li",
+      "Handrails, ladders, and miscellaneous bridge steel"
+    ],
+    [
+      "li",
+      "Torch cutting and on-site fabrication"
+    ],
+    [
+      "li",
+      "Structural retrofits and reinforcement welding"
+    ],
+    [
+      "li",
+      "Field corrections, weld removal, and carbon arc gouging"
+    ]
+  ]
+}

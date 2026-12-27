@@ -1,0 +1,20 @@
+{
+  "title": "Municipal Water Tower Repair",
+  "topic": "Water",
+  "image": "tower",
+  "setting": "Municipal water facility",
+  "intro": "A leaking fill-pipe penetration required replacement inside the bowl of a water tower.",
+  "challenge": "The opening was too small to bring the replacement section in as one piece.",
+  "work": "The crew removed the leaking section, carried the replacement in pieces, reassembled it inside and welded it into position. The repair passed visual and hydro testing before the tower returned to service.",
+  "detail": "water",
+  "services": [
+    "industrial-welding",
+    "emergency-welding"
+  ],
+  "industries": [
+    "water-wastewater",
+    "municipal"
+  ],
+  "location": "",
+  "status": "Completed"
+}
