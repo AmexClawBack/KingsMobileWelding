@@ -1,0 +1,47 @@
+{
+  "https://www.linkedin.com/company/kings-mobile-welding": {
+    "status": 200,
+    "final": "https://www.linkedin.com/company/kings-mobile-welding",
+    "note": "HTTP reachability only"
+  },
+  "https://www.instagram.com/kingsmobilewelding": {
+    "status": 200,
+    "final": "https://www.instagram.com/kingsmobilewelding",
+    "note": "HTTP reachability only"
+  },
+  "https://www.facebook.com/p/Kings-Mobile-Welding-61572979167213": {
+    "status": 200,
+    "final": "https://www.facebook.com/p/Kings-Mobile-Welding-61572979167213",
+    "note": "HTTP reachability only"
+  },
+  "https://www.census.gov/naics/": {
+    "status": 403,
+    "final": "https://www.census.gov/naics/",
+    "note": "Access limited or temporary failure"
+  },
+  "https://sam.gov/": {
+    "status": 200,
+    "final": "https://sam.gov/",
+    "note": "HTTP reachability only"
+  },
+  "https://eva.virginia.gov/": {
+    "status": 200,
+    "final": "https://eva.virginia.gov/",
+    "note": "HTTP reachability only"
+  },
+  "https://sbsd.virginia.gov/small-business-certification/": {
+    "status": 200,
+    "final": "https://sbsd.virginia.gov/small-business-certification/",
+    "note": "HTTP reachability only"
+  },
+  "https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js": {
+    "status": 200,
+    "final": "https://unpkg.com/@sveltia/cms@5.25.0/dist/sveltia-cms.js",
+    "note": "HTTP reachability only"
+  },
+  "https://www.googletagmanager.com/gtag/js?id=G-40G6PQSXY3": {
+    "status": 200,
+    "final": "https://www.googletagmanager.com/gtag/js",
+    "note": "HTTP reachability only"
+  }
+}

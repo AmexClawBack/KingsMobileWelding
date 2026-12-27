@@ -1,0 +1,12 @@
+# Accessibility and functional review
+
+Target WCAG 2.2 AA. This is a sampled automated and visual review, not a certification of conformance.
+
+- 195 page and viewport combinations across 13 representative templates. Chrome widths 320, 375, 390, 430, 700, 701, 768, 960, 961, 1024, 1280, 1440 and 1920. Playwright WebKit at 390 and 1280. The narrow runs use touch and mobile emulation. No overflow, reported clipped boxes, uncaught browser errors or unexpected HTTP failures in the matrix. `reports/browser.json` records the results.
+- A separate Chrome pass loaded 186 site pages at 375 and 1280. No reported layout or JavaScript errors. The separate CMS admin shell retained its vendor UI and was checked for configuration compatibility, not authenticated access.
+- Axe-core ran 26 checks across the representative templates at 390 and 1440 with WCAG A/AA rule tags including 2.1 and 2.2. Zero automated findings. Lighthouse homepage accessibility was 100 in both final profiles.
+- Tested opening and dismissing menus with Escape, mobile links, small-screen navigation with scripts disabled, article filtering, both video variants, pause, resume, scroll visibility and reduced motion. A narrow-width review led to smaller headings and improved separation of video and text. The mobile and desktop headers use the same source links and keyboard-accessible disclosure elements.
+- The sticky-free header, skip link, visible focus styles, semantic form labels, native required fields, feedback region, phone and email links remain available. Both quote and career forms exercised client validation, multipart file submission, simulated rejection and success. No production inquiries. An isolated production-origin simulation checked the four event names and excluded typed mock information without contacting Google.
+- The loop has no soundtrack. It is decorative. Key content stays in the HTML. Confirm flashing and readability on actual devices in daylight before publishing. Follow up with a screen reader, keyboard-only navigation, forced colors, magnification, low-power autoplay and representative Android and iOS hardware. Automated box checks cannot identify every visual collision or judge all alternative text.
+
+`reports/after` includes screenshots named engine-width-index. Indices 0–12 are home, services, bridge, locks, trestle, areas, Newport News, article directory, article, qualifications, procurement, quote and careers. The matrix retains home at every width plus the complete 390 and 1440 Chrome samples.

@@ -1,0 +1,26 @@
+{
+  "version": "13.9.1",
+  "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": 2569.3711,
+    "total-blocking-time": 39,
+    "cumulative-layout-shift": 0.00008649727557431576,
+    "total-byte-weight": 2495709,
+    "first-contentful-paint": 769.3711000000001
+  },
+  "issues": [
+    "largest-contentful-paint",
+    "bf-cache",
+    "cache-insight",
+    "image-delivery-insight",
+    "lcp-discovery-insight",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+  ],
+  "warnings": []
+}

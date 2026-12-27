@@ -1,11 +1,23 @@
-# Kings Mobile Welding rebuild
+# Kings Mobile Welding review checklist
 
-- [x] 1. Read brief, inspect repository, protect original tips (8e9733a, ed092a3) and isolate development.
-- [ ] 1, 5. Baseline, inventory, deduplication and redirect decisions
-- [ ] 2–4. Components, collections, build validation, shared styles and scripts
-- [ ] 6–9. Research, visual system, navigation and markets
-- [ ] 10–12. Homepage, video and portfolio
-- [ ] 13–19. SEO, resources, internal links, schema and intake
-- [ ] 20–23. Measure, crawl, accessibility, responsive and regression tests
-- [ ] 24–25. Second inspection, documentation and growth plan
-- [ ] Owner decision after review. No publication, live configuration or account changes.
+Development branch `redesign/field-welding`. No merge, push, publication, domain, mail or hosting change. Local preview [127.0.0.1:4173](http://127.0.0.1:4173/). Restart with `npm run build` followed by `npm run preview` if needed.
+
+- [x] 1. Audit and preserve the two original tips in local tags. Read [website audit](WEBSITE_AUDIT.md), [codebase audit](CODEBASE_AUDIT.md) and [original source inventory](reports/FILE_INVENTORY.csv).
+- [x] 2–4. Shared static components, one navigation configuration, company data, styles, scripts, templates and validated collections. See [architecture](ARCHITECTURE.md) and [maintenance](MAINTENANCE_GUIDE.md).
+- [x] 5. Map all 834 historical source, sitemap and reference paths in [inventory](URL_INVENTORY.csv), [decisions](DUPLICATE_PAGE_REPORT.csv) and [redirects](REDIRECT_MAP.csv).
+- [x] 6–9. Review contractor sites, apply visual direction and separate capabilities from markets. [Research](RESEARCH.md), [visual system](DESIGN_SYSTEM.md), [market priorities](INDUSTRY_EXPANSION_REPORT.md).
+- [x] 10–12. Homepage, 50-state map, two original-footage cuts, six approved-source cases. [Video report](VIDEO_OPTIMIZATION_REPORT.md), [desktop](public/assets/video/kings-hero-desktop.mp4) and [mobile](public/assets/video/kings-hero-mobile.mp4).
+- [x] 13–19. Canonicals, XML, 55 articles, 60 capabilities, 28 industries, 17 location pages, four guides and contractor intake. [SEO report](SEO_REPORT.md), [keyword map](KEYWORD_MAP.csv), [link graph](reports/INTERNAL_LINKS.csv).
+- [x] 20–23. [Performance](PERFORMANCE_REPORT.md), [accessibility](ACCESSIBILITY_REPORT.md), [crawl](LINK_CHECK_REPORT.csv) and local automated checks. PR-only workflow added. [Desktop before](reports/before/desktop.jpg), [desktop after](reports/after/desktop.jpg), [mobile before](reports/before/mobile.jpg), [mobile after](reports/after/mobile.jpg).
+- [x] 24. Repeat inspection and isolated inheritance test. The final build has 186 rendered pages plus the separate Sveltia admin shell, 184 sitemap entries and 1,352 redirect aliases. Final crawl covered 21,587 records and 1,810 unique local HTTP requests without internal failures. 195 representative browser samples, 26 axe samples and 372 additional page-width checks completed. Four mock-only GA4 events verified. Results in reports.
+- [x] 25. [90-day plan](SEO_90_DAY_PLAN.md), [changelog](CHANGELOG.md) and [deployment and rollback steps](ARCHITECTURE.md).
+- [ ] Owner review before any future release.
+
+## Remaining issues and decisions
+
+1. **Urgent legacy privacy review.** Prior public asset paths contained W-9 and insurance PDFs. Their contents were not read or queried on production. New build excludes them and tests local 404s. Check live exposure, caches, prior copies, downstream access and Git history privately. Removing files from this branch cannot remediate older copies. No history rewriting was attempted.
+2. **Release plumbing.** Production remains as found. Serve only dist. Review the optional edge handler and host HTTP rules together. The manifest, preview server and redirect tests are working locally. Pages alone does not run server code. Authorization is needed to publish or change routing. Verify real HTTPS, 404s, cache headers, canonical variants, Google verification and redirects on the approved host.
+3. **Business evidence.** Confirm the final statement, insurance and registration status, current certifications, published logos and image usage rights, publication-sensitive case details and legal notices. Six cases relied on prior company pages. Unverified names and candidate jobs were held back. Five cases use site settings instead of unverifiable city names.
+4. **External integrations.** Live Sveltia sign-in and writing to the other GitHub repository were not tested. The read-only feed import list worked and config matches. Imported posts require local review. No live Formspree submissions, inbox delivery, file-size entitlement or production GA4 collection tested. Local mocks verified both form paths, attachments, validation, errors, success and event data. Census returned 403 to the link checker while its official NAICS page was accessible through web research. Recheck manually if needed. No other public HTTP target returned a non-200 final status.
+5. **Organic performance.** No authenticated traffic, backlink, GBP or Search Console measurements. Reconcile mergers with those data before release. PageSpeed returned 429. Final mobile lab LCP was 2.57 s. Real-user LCP, CLS and INP remain unknown. Automated tests and device emulation do not replace assistive technology or field hardware checks.
+6. **Scope of QA.** No known failed local checks. GitHub Actions itself has not run remotely. The PDF is a reviewed, generated snapshot and must be refreshed as part of a contact or credentials edit. The maintenance guide documents the refresh step.
