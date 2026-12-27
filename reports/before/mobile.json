@@ -1,0 +1,35 @@
+{
+  "version": "13.9.1",
+  "scores": {
+    "performance": 50,
+    "accessibility": 95,
+    "best-practices": 96,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": 9854.852875,
+    "total-blocking-time": 1356,
+    "cumulative-layout-shift": 0,
+    "total-byte-weight": 18619192,
+    "first-contentful-paint": 967.94115
+  },
+  "issues": [
+    "largest-contentful-paint",
+    "total-blocking-time",
+    "max-potential-fid",
+    "errors-in-console",
+    "interactive",
+    "mainthread-work-breakdown",
+    "unsized-images",
+    "color-contrast",
+    "total-byte-weight",
+    "unminified-css",
+    "unused-css-rules",
+    "cache-insight",
+    "document-latency-insight",
+    "image-delivery-insight",
+    "lcp-discovery-insight",
+    "network-dependency-tree-insight"
+  ],
+  "warnings": []
+}
