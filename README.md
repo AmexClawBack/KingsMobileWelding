@@ -1,2 +1,0 @@
-© 2025 Kings Mobile Welding. All rights reserved. 
-Testing my remote repository.
