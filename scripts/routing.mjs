@@ -2,7 +2,7 @@
 export function permanent(url, redirects, canonical) {
   const key = decodeURIComponent(url.pathname)
   const slug = url.searchParams.get('slug')
-  if (slug && ['/posts/', '/blog/posts/'].includes(key) && /^[a-z0-9-]+$/.test(slug)) {
+  if (slug && /^\/(?:blog\/)?posts(?:\/|\.html|\/index\.html)?$/.test(key) && /^[a-z0-9-]+$/.test(slug)) {
     const dest = '/blog/posts/' + slug + '/'
     if (canonical.has(dest) || redirects[dest]) {
       const params = new URLSearchParams(url.search)

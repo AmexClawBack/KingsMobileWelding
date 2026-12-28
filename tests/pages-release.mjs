@@ -59,7 +59,10 @@ try {
     '/contact.html?ref=book#quote',
     '/docs.html?ref=book#documents',
     '/posts/?slug=' + slug + '&ref=article',
-    '/industries/commercial-industrial/',
+    '/blog/posts.html?slug=' + slug + '&ref=article#main',
+    '/posts/index.html?slug=' + slug + '&ref=article#main',
+    ...Object.entries(JSON.parse(fs.readFileSync('reports/POST_LAUNCH_LIVE.json')).redirects)
+      .filter(([, item]) => item.status === 404).map(([path]) => path + '?ref=case#main'),
     '/about/',
     '/areas.html',
     '/services/field-welding-services-commercial-construction/',

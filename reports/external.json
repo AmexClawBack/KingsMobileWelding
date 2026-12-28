@@ -17,7 +17,8 @@
   "https://www.census.gov/naics/": {
     "status": 403,
     "final": "https://www.census.gov/naics/",
-    "note": "Access limited or temporary failure"
+    "note": "Automated request returned 403. Normal Chrome returned 200 and displayed NAICS Search on 2026-12-28.",
+    "browserStatus": 200
   },
   "https://sam.gov/": {
     "status": 200,

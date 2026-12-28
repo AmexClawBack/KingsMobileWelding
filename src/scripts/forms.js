@@ -24,6 +24,11 @@ form.onsubmit = async (event) => {
     attachments.focus()
     return
   }
+  if (files.some((file) => !/\.(pdf|jpe?g|png|webp|docx?)$/i.test(file.name))) {
+    statusLine.textContent = 'Choose PDF, JPG, PNG, WebP or Word attachments.'
+    attachments.focus()
+    return
+  }
   submit.disabled = true
   statusLine.textContent = 'Sending…'
   try {
@@ -54,9 +59,10 @@ form.onsubmit = async (event) => {
       window.measure?.('generate_lead')
       location.assign('/quote-request-received/')
     }
-  } catch {
-    statusLine.textContent =
-      'We could not confirm delivery. Check your email address, try without attachments or email our team directly.'
+  } catch (error) {
+    statusLine.textContent = error.name === 'TimeoutError'
+      ? 'Delivery could not be confirmed within 30 seconds. Try smaller files or email our team directly.'
+      : 'We could not confirm delivery. Check your email address, try without attachments or email our team directly.'
     statusLine.focus()
   } finally {
     submit.disabled = false

@@ -1,5 +1,7 @@
 # Kings Mobile Welding post-launch review
 
+This is the original recovery snapshot. See the [final review](../final/README.md) for the two later photo replacements, revised counts and new test results.
+
 The [local preview](http://127.0.0.1:4173/) is on `fix/interior-photography`, based on editable source commit `5251ffa`. The live GitHub Pages branch still points to `e594f00`. The home page's existing hero, video, photography, brand and navigation are included in the preview alongside the expanded client grid.
 
 ## Photography and client artwork

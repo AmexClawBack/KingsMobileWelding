@@ -93,5 +93,5 @@ fs.writeFileSync(
     ...Object.entries(redirects).map(([a, b]) => [a, b, 301]),
   ]),
 )
-await checkPhotos({ allowMissing: true })
+await checkPhotos()
 console.log(pages.length + ' pages, ' + Object.keys(redirects).length + ' permanent redirects.')

@@ -534,13 +534,13 @@
   },
   "/services/heavy-civil-welding-subcontractor/": {
     "lead": {
-      "id": "field-heavy-civil-detail",
-      "source": "field-heavy-civil-detail",
+      "id": "lift",
+      "source": "lift",
       "type": "owner",
-      "original": "kmw-before-site-rebuild:assets/img/past/DOT-bumper-repair.JPG",
-      "alt": "Steel connection details at a roadway safety assembly.",
+      "original": "kmw-before-site-rebuild:assets/img/home/cap-industrial.webp",
+      "alt": "Welder in a hood holding an electrode beside a waterway.",
       "credit": "Kings Mobile Welding archive",
-      "focal": "50% 50%"
+      "focal": "66% 50%"
     }
   },
   "/services/welding-subcontractor/": {
@@ -1854,13 +1854,13 @@
   },
   "/blog/posts/vdot-bridge-welding-contractor-virginia-aws-d1-5-bridge-welders-pile-splicing-carbon-arc-gouging-kings-mobile-welding/": {
     "lead": {
-      "id": "illustration-blog-vdot-bridge-welding-contractor-virginia-aws-d1-5-bridge-welders-pile-splicing-carbon-arc-gouging-kings-mobile-welding",
-      "source": "illustration-blog-vdot-bridge-welding-contractor-virginia-aws-d1-5-bridge-welders-pile-splicing-carbon-arc-gouging-kings-mobile-welding",
-      "type": "illustrative",
-      "original": "ImageGen/exec-dd5cddd1-3736-4d97-9129-0b59b3b6b6d3.png",
-      "alt": "Exposed steel H-piles and an unfinished concrete pier in a bridge work area.",
-      "credit": "AI-generated illustration",
-      "focal": "50% 50%"
+      "id": "bridge-joint-crew",
+      "source": "bridge-joint-crew",
+      "type": "owner",
+      "original": "kmw-before-site-rebuild:assets/img/home/cap-bridge.webp",
+      "alt": "Crew fitting a steel bridge deck joint during a lane closure.",
+      "credit": "Kings Mobile Welding archive",
+      "focal": "50% 53%"
     }
   },
   "/blog/posts/solar-farm-welding-structural-pile-and-utility-welding-on-solar-projects-aws-d1-1-guide/": {

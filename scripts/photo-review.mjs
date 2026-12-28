@@ -4,7 +4,7 @@ import { esc } from '../src/components/shared.mjs'
 import { csv } from './csv.mjs'
 import register from '../src/data/photos.json' with { type: 'json' }
 
-const directory = 'reports/post-launch'
+const directory = process.env.KMW_PHOTO_REVIEW || 'reports/final'
 fs.mkdirSync(directory, { recursive: true })
 const { pages } = JSON.parse(fs.readFileSync('reports/manifest.json', 'utf8'))
 const items = pages.filter(({ url }) => url !== '/').flatMap(({ url }) => {

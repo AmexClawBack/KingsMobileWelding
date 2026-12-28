@@ -1,4 +1,4 @@
-// Optional standalone Worker source. Bundle with its imports only after release approval.
+// Optional redirect Worker. Compile locally for review. Deployment requires separate approval.
 // This file is outside dist and is not registered with the hosting provider.
 import manifest from '../reports/manifest.json' with { type: 'json' }
 import { permanent } from './routing.mjs'

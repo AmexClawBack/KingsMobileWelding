@@ -232,7 +232,9 @@ try {
       const res = await fetchOnce(from),
         target = await fetchOnce(to)
       const workerResponse = await edge.fetch(new Request(co.url + from + '?ref=check'))
+      const head = await edge.fetch(new Request(co.url + from + '?ref=head&ref=a%2Bb', { method: 'HEAD' }))
       const pass =
+        head.status === 301 && head.headers.get('location') === co.url + to + '?ref=head&ref=a%2Bb' &&
         workerResponse.status === 301 &&
         workerResponse.headers.get('location') === co.url + to + '?ref=check' &&
         res.status === 301 &&
@@ -253,8 +255,14 @@ try {
     })
   }
   const legacySlug = pages.find((p) => p.type === 'blog').url
-  const params = await fetchOnce('/posts/?slug=' + legacySlug.split('/')[3] + '&ref=legacy')
-  check(params.location === legacySlug + '?ref=legacy', 'Legacy query')
+  for (const prefix of ['/posts', '/blog/posts']) {
+    for (const suffix of ['', '/', '.html', '/index.html']) {
+      const alias = prefix + suffix + '?slug=' + legacySlug.split('/')[3] + '&ref=legacy'
+      const params = await fetchOnce(alias)
+      const worker = await edge.fetch(new Request(co.url + alias))
+      check(params.location === legacySlug + '?ref=legacy' && worker.headers.get('location') === co.url + params.location, 'Legacy query ' + alias)
+    }
+  }
   for (const path of [
     '/missing-page-demo/',
     '/blog/404.html',

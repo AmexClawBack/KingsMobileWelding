@@ -171,8 +171,10 @@ async function functionality() {
       })
     const data = route.request().postDataBuffer()?.toString() || ''
     received++
-    if (!data.includes('preview@example.com') || !data.includes('sample.pdf'))
+    if (!data.includes('preview@example.com') || !data.includes('sample.pdf') || !data.includes('scope.JPG') ||
+        !route.request().headers()['content-type']?.startsWith('multipart/form-data; boundary='))
       issues.push('Form payload missing')
+    if (status === 0) return route.abort()
     await route.fulfill({
       status,
       json: { ok: status === 200 },
@@ -199,23 +201,32 @@ async function functionality() {
       await page.getByRole('status').filter({ hasText: 'Choose up to 10 attachments' }).waitFor()
       assert.equal(received, previous)
     }
-    await page.setInputFiles('#attachments', {
-      name: 'sample.pdf',
-      mimeType: 'application/pdf',
-      buffer: Buffer.from('Local test'),
-    })
+    await page.setInputFiles('#attachments', { name: 'unsupported.txt', mimeType: 'text/plain', buffer: Buffer.from('Mock') })
+    await submit.click()
+    await page.getByText('Choose PDF, JPG', {exact:false}).waitFor()
+    assert.equal(received, previous)
+    await page.setInputFiles('#attachments', [
+      { name: 'sample.pdf', mimeType: 'application/pdf', buffer: Buffer.from('Local test') },
+      { name: 'scope.JPG', mimeType: 'image/jpeg', buffer: Buffer.from('Local test') },
+    ])
     status = 413
     await submit.click()
     await page.getByText('The attachments are too large', { exact: false }).waitFor()
-    status = 422
+    status = 429
     await submit.click()
-    await page.getByText('We could not confirm', { exact: false }).waitFor()
+    await page.getByText('temporarily busy', { exact: false }).waitFor()
+    for (status of [422, 0]) {
+      await submit.click()
+      await page.getByText('We could not confirm', { exact: false }).waitFor()
+      assert.equal(await page.inputValue('#message'), 'Local mock')
+      assert.equal(await submit.isEnabled(), true)
+    }
     status = 200
     await submit.click()
     if (path === '/contact/') await page.waitForURL('**/quote-request-received/')
     else await page.getByText('Thank you. Your information', { exact: false }).waitFor()
   }
-  assert.equal(received, 6)
+  assert.equal(received, 10)
   await page.goto(url + '/docs.html?ref=bookmark#documents')
   assert.equal(page.url(), url + '/procurement/?ref=bookmark#documents')
   assert.equal(await page.locator('#documents').count(), 1)
