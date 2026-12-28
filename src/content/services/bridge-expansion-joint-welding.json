@@ -3,5 +3,6 @@
   "topic": "Bridge",
   "image": "joint",
   "intro": "We weld expansion joint steel, including elastomeric expansion dam repairs and replacements, during bridge rehabilitation. We coordinate with demolition, placement and inspection crews.",
-  "planning": "Break out joint lengths by lane and stage. Include the closure schedule, deck access, joint sections and the handoff time for following trades."
+  "planning": "Break out joint lengths by lane and stage. Include the closure schedule, deck access, joint sections and the handoff time for following trades.",
+  "scopeReview": "Give the actual time available after demolition and before the joint assembly or concrete must go in. Mark the welds the inspector needs to see before placement, and identify the measurements that can only be taken after exposure."
 }

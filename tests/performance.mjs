@@ -9,7 +9,7 @@ import { executablePath } from './browser.mjs'
 import { chromium } from 'playwright'
 const before = process.argv.includes('--before')
 const base = before ? 'before' : 'after'
-const dir = 'reports/' + base
+const dir = process.env.KMW_REVIEW_OUTPUT || 'reports/' + base
 fs.mkdirSync(dir, { recursive: true })
 let server,
   url = 'http://127.0.0.1:4173/'
@@ -46,7 +46,7 @@ if (before) {
   url = 'http://127.0.0.1:4174/'
 }
 if (!before) {
-  server = serve(4181)
+  server = serve(4181, process.env.KMW_REVIEW_BUILD || 'dist')
   url = 'http://127.0.0.1:4181/'
 }
 let browser = await chromium.launch({ executablePath, args: ['--remote-debugging-port=9281'] })

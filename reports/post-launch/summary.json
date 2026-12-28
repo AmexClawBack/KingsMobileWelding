@@ -1,0 +1,40 @@
+{
+  "productionSitemap": 184,
+  "localInterior": 185,
+  "liveRedirects": {
+    "200": 1264,
+    "301": 62,
+    "404": 26
+  },
+  "oldWorkAssetCount": 38,
+  "intactWorkAssets": 38,
+  "knownDuplicatesInArchive": [
+    "bridge",
+    "joint"
+  ],
+  "photoAssignments": {
+    "Kept at same page and slot": 27,
+    "Recovered archive original": 27,
+    "Reassigned working original": 7,
+    "Generated illustrative": 122,
+    "Selected KMW owner upload": 5
+  },
+  "missing": [],
+  "ownerAssets": 66,
+  "photoPlacements": 188,
+  "oldMainPlacements": 262,
+  "oldMainDistinct": 38,
+  "oldRepeatedPaths": 35,
+  "oldEmptyAlt": 258,
+  "oldBlogMainPlacements": 56,
+  "repeat": {
+    "aws": [
+      75,
+      0
+    ],
+    "mobilization": [
+      60,
+      0
+    ]
+  }
+}

@@ -2,6 +2,7 @@ import { nav, co, hq, tel, mail } from '../content.mjs'
 import certifications from '../data/certifications.json' with { type: 'json' }
 import clients from '../data/clients.json' with { type: 'json' }
 import associations from '../data/associations.json' with { type: 'json' }
+import { photoFocalClass, primaryImage } from '../photos.mjs'
 export const esc = (s) =>
   String(s)
     .replaceAll('&', '&amp;')
@@ -36,15 +37,24 @@ export const social = () =>
     .join('')
 export const logo = () =>
   `<a class="brand" href="/" aria-label="${esc(co.brand)} home"><img src="${co.logo}" width="580" height="261" alt="${esc(co.brand)}"></a>`
-export const photo = (id, alt = '', eager = false, sizes = '(max-width: 680px) 100vw, 45vw') => {
+export const photo = (id, alt = '', eager = false, sizes = '(max-width: 680px) 100vw, 45vw', record) => {
   const base = '/media/' + id
-  const set = (ext) => [480, 880, 1400].map((n) => base + '-' + n + '.' + ext + ' ' + n + 'w').join(', ')
-  return `<picture><source type="image/avif" sizes="${sizes}" srcset="${set('avif')}"><img src="${base}-880.webp" srcset="${set('webp')}" sizes="${sizes}" width="880" height="720" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></picture>`
+  const widths = record?.sizes || [480, 880, 1400]
+  const preferred = record ? primaryImage(record) : { path: base + '-880.webp', width: 880, height: 720 }
+  const set = (ext) => widths.map((n) => base + '-' + n + '.' + ext + ' ' + n + 'w').join(', ')
+  return `<picture><source type="image/avif" sizes="${sizes}" srcset="${set('avif')}"><img src="${preferred.path}" srcset="${set('webp')}" sizes="${sizes}" width="${preferred.width}" height="${preferred.height}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></picture>`
+}
+export function pagePhoto(record, slot, sizes) {
+  if (!record) return ''
+  const illustration = record.type === 'illustrative'
+  const caption = illustration ? '<figcaption>' + esc(record.credit) + '</figcaption>' : ''
+  const className = ['page-photo', photoFocalClass(record.focal)].filter(Boolean).join(' ')
+  return `<figure class="${className}" data-photo-slot="${slot}" data-photo-source="${esc(record.source)}">${photo(record.id, record.alt, slot === 'lead', sizes, record)}${caption}</figure>`
 }
 export const strip = () =>
   `<div class="strip"><div class="wrap">${certifications.map(([symbol, a, b]) => `<a href="/qualifications/">${icon(symbol)}<span>${esc(a)} <span>${esc(b)}</span></span></a>`).join('')}</div></div>`
 export const logos = (trade = false) =>
-  `<section class="wrap space" id="${trade ? 'associations' : 'clients'}">${label(trade ? 'Memberships' : 'Contractors we’ve worked with')}<h2>${trade ? 'Industry Associations' : 'Selected Clients'}</h2><div class="logos ${trade ? 'trade' : ''}">${Object.entries(
+  `<section class="wrap space" id="${trade ? 'associations' : 'clients'}">${label(trade ? 'Memberships' : 'Organizations we’ve worked with')}<h2>${trade ? 'Industry Associations' : 'Selected Clients'}</h2><div class="logos ${trade ? 'trade' : ''}">${Object.entries(
     trade ? associations : clients,
   )
     .map(

@@ -182,7 +182,8 @@ try {
     if (p.type === 'services') check(graph.at(-1)['@type'] === 'Service', 'Missing service')
     if (['projects', 'guides', 'blog'].includes(p.type))
       check(graph.at(-1)['@type'] === 'Article', 'Missing article')
-    add(p.url, $('meta[property="og:image"]').attr('content'), 'og:image')
+    const socialImage = $('meta[property="og:image"]').attr('content')
+    if (socialImage || p.url === '/') add(p.url, socialImage, 'og:image')
     $('a,form,img,source,link,script[src],video[src]').each((i, e) => {
       const el = $(e)
       if (el.attr('srcset'))

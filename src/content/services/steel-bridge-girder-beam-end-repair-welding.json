@@ -3,5 +3,6 @@
   "topic": "Bridge",
   "image": "bracing",
   "intro": "We support engineer-directed repairs at girder ends, webs, flanges and bearing areas, including steel replacement and reinforcement plates.",
-  "planning": "Send the marked girder elevations and deterioration limits with any staging, access and inspection requirements."
+  "planning": "Send the marked girder elevations and deterioration limits with any staging, access and inspection requirements.",
+  "scopeReview": "Send both sides of the affected web and the lower flange near the bearing. State whether measurements are available before closure and who will authorize a revised detail when corrosion extends past the steel shown on the plans."
 }

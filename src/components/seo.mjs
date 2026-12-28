@@ -1,5 +1,6 @@
 import { co, all } from '../content.mjs'
 import { esc, link } from './shared.mjs'
+import { primaryImage } from '../photos.mjs'
 const parents = {
   services: '/services/',
   industries: '/industries/',
@@ -25,8 +26,10 @@ export const description = (p) => {
     : p.intro.slice(0, 156).replace(/\s+\S*$/, '') + '…'
 }
 export function seo(p) {
+  const lead = p.photos.lead
+  const preferred = lead && primaryImage(lead)
   const canonical = co.url + p.url,
-    image = co.url + '/media/' + p.image + '-880.webp',
+    image = preferred ? co.url + preferred.path : p.url === '/' ? co.url + '/media/' + p.image + '-880.webp' : undefined,
     title = p.title + ' | ' + co.brand
   const desc = description(p),
     business = co.url + '/#organization',
@@ -93,6 +96,7 @@ export function seo(p) {
       datePublished: p.date,
     })
   return `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canonical}">
- ${p.noindex ? '<meta name="robots" content="noindex">' : ''}<meta property="og:type" content="${isArticle ? 'article' : 'website'}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${image}"><meta name="twitter:card" content="summary_large_image">
+ ${p.noindex ? '<meta name="robots" content="noindex">' : ''}<meta property="og:type" content="${isArticle ? 'article' : 'website'}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}">${image ? `<meta property="og:image" content="${image}">` : ''}<meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}">
+ ${lead ? `<meta property="og:image:width" content="${preferred.width}"><meta property="og:image:height" content="${preferred.height}"><meta property="og:image:alt" content="${esc(lead.alt)}"><meta name="twitter:image" content="${image}"><meta name="twitter:image:alt" content="${esc(lead.alt)}">` : ''}
  <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c')}</script>`
 }

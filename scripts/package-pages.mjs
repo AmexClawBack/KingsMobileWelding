@@ -4,7 +4,9 @@ import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { join, relative } from 'node:path'
 import { XMLValidator } from 'fast-xml-parser'
+import { checkPhotos } from './check-photos.mjs'
 
+await checkPhotos()
 const read = (path) => fs.readFileSync(path, 'utf8')
 const { pages, redirects } = JSON.parse(read('reports/manifest.json'))
 const cname = fs.readFileSync('dist/CNAME')

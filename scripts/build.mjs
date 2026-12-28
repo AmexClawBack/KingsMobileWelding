@@ -8,13 +8,15 @@ import { esc } from '../src/components/shared.mjs'
 import { images } from './images.mjs'
 import { aliases } from './redirects.mjs'
 import { csv } from './csv.mjs'
+import { assignPhotos, photoStyles } from '../src/photos.mjs'
+import { checkPhotos } from './check-photos.mjs'
 const output = (url, data) => {
   const file = 'dist' + url + (url.endsWith('/') ? 'index.html' : '')
   fs.mkdirSync(dirname(file), { recursive: true })
   fs.writeFileSync(file, data)
 }
-const pages = [...all, ...guides]
-const urls = pages.map((p) => p.url)
+const sources = [...all, ...guides]
+const urls = sources.map((p) => p.url)
 const redirects = aliases(urls)
 fs.rmSync('dist', { recursive: true, force: true })
 for (const path of fs.readdirSync('public', { recursive: true }))
@@ -39,7 +41,7 @@ for (const [name, weights] of [
 }
 const css = fs
   .readFileSync('src/styles/global.css', 'utf8')
-  .replace(/@import ['"](.+?)['"];/g, (_, f) => fs.readFileSync('src/styles/' + f, 'utf8'))
+  .replace(/@import ['"](.+?)['"];/g, (_, f) => fs.readFileSync('src/styles/' + f, 'utf8')) + '\n' + photoStyles()
 output('/assets/site.css', css)
 fs.cpSync('src/scripts', 'dist/assets', { recursive: true })
 const v = createHash('sha256')
@@ -52,6 +54,7 @@ const v = createHash('sha256')
   )
   .digest('hex')
   .slice(0, 10)
+const pages = assignPhotos(sources, await images())
 for (const page of pages) output(page.url, render(page, v))
 output(
   '/sitemap.xml',
@@ -90,5 +93,5 @@ fs.writeFileSync(
     ...Object.entries(redirects).map(([a, b]) => [a, b, 301]),
   ]),
 )
-await images()
+await checkPhotos({ allowMissing: true })
 console.log(pages.length + ' pages, ' + Object.keys(redirects).length + ' permanent redirects.')

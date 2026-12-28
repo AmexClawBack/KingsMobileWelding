@@ -159,12 +159,10 @@
   content: '';
   background: linear-gradient(0deg, #020d19fa 0%, #07121eb8 14%, transparent 49%);
 }
-.card img,
-.post img {
+.card img {
   transition: transform 0.45s;
 }
-.card:hover img,
-.post:hover img {
+.card:hover img {
   transform: scale(1.035);
 }
 .card span {
@@ -249,6 +247,22 @@
   width: 100%;
   object-fit: contain;
   max-height: 85px;
+}
+.logos:not(.trade) {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(10px, 1.65vw, 24px);
+}
+.logos:not(.trade) > div {
+  display: grid;
+  align-items: center;
+  min-block-size: clamp(68px, 8vw, 118px);
+  padding: clamp(7px, 1.15vw, 17px);
+  border: 1px solid var(--line);
+  background: white;
+}
+.logos:not(.trade) img {
+  height: clamp(48px, 5.5vw, 78px);
 }
 .trade {
   grid-template-columns: repeat(4, 1fr);

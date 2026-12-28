@@ -1,0 +1,46 @@
+{
+  "generated": 130,
+  "uses": 122,
+  "unused": [
+    {
+      "id": "page-safety",
+      "output": "exec-35aaae6d-9ca8-4f60-a24a-8d35c8980575.png",
+      "status": "Owner image selected"
+    },
+    {
+      "id": "services-steel-deck-shear-stud-welding",
+      "output": "exec-42d0640c-5587-4a7a-86fb-08e121620067.png",
+      "status": "Owner image selected"
+    },
+    {
+      "id": "services-government-and-dot-welding",
+      "output": "exec-d49dc138-429a-423c-9d83-950fa44c34db.png",
+      "status": "Owner image selected"
+    },
+    {
+      "id": "blog-when-marine-contractors-need-sheet-pile-welding-support",
+      "output": "exec-acf06798-04bc-471a-8a20-be538eb32c13.png",
+      "status": "Replaced after image review"
+    },
+    {
+      "id": "blog-the-crucial-role-of-welding-in-commercial-roofing-and-why-kings-mobile-welding-is-the-top-choice",
+      "output": "exec-324ed2eb-d6b2-483a-bb68-dcd08a15edb5.png",
+      "status": "Owner image selected"
+    },
+    {
+      "id": "blog-emergency-welding-in-hampton-roads-kings-mobile-welding",
+      "output": "exec-39c221c5-f745-498d-a081-687861dc2998.png",
+      "status": "Owner image selected"
+    },
+    {
+      "id": "blog-when-commercial-contractors-need-aws-d1-1-structural-steel-welding",
+      "output": "exec-571dda68-0b35-4054-bb38-01b9529bd6f2.png",
+      "status": "Owner image selected after HEIC review"
+    },
+    {
+      "id": "blog-why-kings-mobile-welding-can-charge-less-than-the-competition",
+      "output": "exec-3720e09b-87dc-47c2-a62e-5aeac12596a9.png",
+      "status": "Owner image selected after HEIC review"
+    }
+  ]
+}

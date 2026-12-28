@@ -157,6 +157,7 @@
     grid-template-columns: 58% 42%;
   }
   .posts,
+  .project-index,
   .directory .links {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -305,6 +306,7 @@
   }
   .cards,
   .posts,
+  .project-index,
   .map,
   .feature,
   .twin,
@@ -329,6 +331,9 @@
     min-height: 0;
     aspect-ratio: 1.85;
   }
+  .intro .page-photo {
+    grid-template-rows: auto auto;
+  }
   .feature > div,
   .intro > div {
     padding: 32px var(--gutter);
@@ -351,6 +356,9 @@
   .logos {
     grid-template-columns: repeat(3, 1fr);
     gap: 14px;
+  }
+  .logos:not(.trade) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .logos.trade {
     grid-template-columns: repeat(2, 1fr);
@@ -389,6 +397,17 @@
   }
   .callout .btn {
     margin-top: 14px;
+  }
+}
+@media (max-width: 430px) {
+  .logos:not(.trade) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .logos:not(.trade) > div {
+    min-block-size: 86px;
+  }
+  .logos:not(.trade) img {
+    height: 64px;
   }
 }
 @media (max-width: 379px) {

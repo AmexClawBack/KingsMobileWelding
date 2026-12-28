@@ -20,10 +20,10 @@ const mime = {
   pdf: 'application/pdf',
   mp4: 'video/mp4',
 }
-export function serve(port = 4173) {
+export function serve(port = 4173, root = 'dist') {
   const { redirects, pages } = JSON.parse(fs.readFileSync('reports/manifest.json'))
   const urls = new Set(pages.map((p) => p.url))
-  const files = new Set(fs.readdirSync('dist', { recursive: true }).map((f) => f.replaceAll('\\', '/')))
+  const files = new Set(fs.readdirSync(root, { recursive: true }).map((f) => f.replaceAll('\\', '/')))
   const server = http.createServer((req, res) => {
     try {
       let url = new URL(req.url, 'http://localhost')
@@ -32,7 +32,7 @@ export function serve(port = 4173) {
       const redirect = permanent(url, redirects, urls)
       if (redirect) return res.writeHead(301, { location: redirect }).end()
       let file = key.slice(1) + (key.endsWith('/') ? 'index.html' : '')
-      let exists = files.has(file) && !file.includes('..') && fs.statSync('dist/' + file).isFile()
+      let exists = files.has(file) && !file.includes('..') && fs.statSync(path.join(root, file)).isFile()
       if (!exists) file = '404.html'
       const type = file.split('.').at(-1)
       res.statusCode = exists && file !== '404.html' ? 200 : 404
@@ -41,7 +41,7 @@ export function serve(port = 4173) {
         'cache-control',
         /^(woff2|css|js|mp4|webp|avif|png|svg)$/.test(type) ? 'public,max-age=604800' : 'no-cache',
       )
-      const target = 'dist/' + file
+      const target = path.join(root, file)
       if (type === 'mp4') {
         const size = fs.statSync(target).size
         const range = req.headers.range?.match(/^bytes=(\d+)-(\d*)$/)

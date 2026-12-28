@@ -1,0 +1,200 @@
+[
+  {
+    "name": "S.B. Ballard",
+    "status": "Existing approved client artwork",
+    "served": "/assets/img/s-b-ballard-logo.webp",
+    "width": 340,
+    "height": 89
+  },
+  {
+    "name": "Brasfield & Gorrie",
+    "status": "Existing approved client artwork",
+    "served": "/assets/img/brasfield-gorrie-logo.webp",
+    "width": 276,
+    "height": 155
+  },
+  {
+    "name": "W.M. Brode",
+    "status": "Existing approved client artwork",
+    "served": "/assets/img/w-m-brode-logo.webp",
+    "width": 312,
+    "height": 88
+  },
+  {
+    "name": "M.B. Kahn Construction",
+    "status": "Existing approved client artwork",
+    "served": "/assets/img/MB-Kahn-Construction.webp",
+    "width": 340,
+    "height": 101
+  },
+  {
+    "name": "Marksmen Company",
+    "status": "Existing approved client artwork",
+    "served": "/assets/img/marksmenco-logo-maryland.webp",
+    "width": 190,
+    "height": 132
+  },
+  {
+    "name": "Schoenfelder Renovations",
+    "status": "Existing approved client artwork",
+    "served": "/assets/img/schoenfelder-renovations-logo.webp",
+    "width": 340,
+    "height": 85
+  },
+  {
+    "name": "Sunstall",
+    "status": "Owner-supplied approved client artwork",
+    "original": "sunstall-logo.webp",
+    "originalWidth": 512,
+    "originalHeight": 512,
+    "alpha": true,
+    "sha256": "cd2c01fa4bf018dbdb957dfc10250fc41ddd39d9d1de0ddc63d10fdee929eba3",
+    "served": "/assets/img/sunstall-logo.webp",
+    "width": 505,
+    "height": 223,
+    "bytes": 26238
+  },
+  {
+    "name": "City of Newport News",
+    "status": "Owner-supplied approved client artwork",
+    "original": "NN-logo.jpg",
+    "originalWidth": 400,
+    "originalHeight": 400,
+    "alpha": false,
+    "sha256": "8113f657a29d8ab87fbc2ef5de77b8ba0ea94382e6087b64f5ac654b1e063477",
+    "served": "/assets/img/newport-news-logo.webp",
+    "width": 258,
+    "height": 300,
+    "bytes": 74658
+  },
+  {
+    "name": "OTB Contracting",
+    "status": "Owner-supplied approved client artwork",
+    "original": "otb contracting.jpeg",
+    "originalWidth": 200,
+    "originalHeight": 200,
+    "alpha": false,
+    "sha256": "46391ea3e6ffca7710225d9577af5c7e31eb51a5bfba675126dd8fd4f9e21beb",
+    "served": "/assets/img/otb-contracting-logo.webp",
+    "width": 200,
+    "height": 150,
+    "bytes": 21912
+  },
+  {
+    "name": "MEB",
+    "status": "Owner-supplied approved client artwork",
+    "original": "meb-logo.png",
+    "originalWidth": 3000,
+    "originalHeight": 3000,
+    "alpha": true,
+    "sha256": "076e752bbf8ef69301157280d12ab50b77b9d97653d10d4d6286709e0cc5b0a6",
+    "served": "/assets/img/meb-logo.webp",
+    "width": 520,
+    "height": 197,
+    "bytes": 9046
+  },
+  {
+    "name": "KPI Solutions",
+    "status": "Owner-supplied approved client artwork",
+    "original": "kpi-logo.webp",
+    "originalWidth": 395,
+    "originalHeight": 230,
+    "alpha": true,
+    "sha256": "919067ec82a9100c117fbc5d59ae25242ffdafb250debb3d9d5ecbcf2deff079",
+    "served": "/assets/img/kpi-solutions-logo.webp",
+    "width": 389,
+    "height": 225,
+    "bytes": 10020
+  },
+  {
+    "name": "Rapid Building Solutions",
+    "status": "Owner-supplied approved client artwork",
+    "original": "rapid-logo.png",
+    "originalWidth": 234,
+    "originalHeight": 168,
+    "alpha": true,
+    "sha256": "83eba26cc788c0916f17f962e68fe4fa186f2b52d143a4998251a8434d01b5cd",
+    "served": "/assets/img/rapid-building-solutions-logo.webp",
+    "width": 222,
+    "height": 168,
+    "bytes": 5738
+  },
+  {
+    "name": "Alliance Retail Construction, Inc.",
+    "status": "Owner-supplied approved client artwork",
+    "original": "alliance-retail-logo.jpeg",
+    "originalWidth": 447,
+    "originalHeight": 447,
+    "alpha": false,
+    "sha256": "c7c62dbfbc9a7cf80e8788c1157c1d18169c30672afa9e8edce0a507fbb4b865",
+    "served": "/assets/img/alliance-retail-construction-logo.webp",
+    "width": 408,
+    "height": 162,
+    "bytes": 32782
+  },
+  {
+    "name": "Christopher Newport University",
+    "status": "Owner-supplied approved client artwork",
+    "original": "cnu-logo.png",
+    "originalWidth": 600,
+    "originalHeight": 600,
+    "alpha": false,
+    "sha256": "0fb0659857b85d6f23f8ce735f727f2fc25d510f45cc718d66b9975dcf87621b",
+    "served": "/assets/img/christopher-newport-university-logo.webp",
+    "width": 520,
+    "height": 156,
+    "bytes": 18222
+  },
+  {
+    "name": "Jefferson Lab",
+    "status": "Owner-supplied approved client artwork",
+    "original": "jefferson lab logo.png",
+    "originalWidth": 826,
+    "originalHeight": 451,
+    "alpha": true,
+    "sha256": "6a55f0f72b7940f3d70382d3e7a71c4fa2776fda638a1b42cd7b19c6eed1bd20",
+    "served": "/assets/img/jefferson-lab-logo.webp",
+    "width": 520,
+    "height": 263,
+    "bytes": 29472
+  },
+  {
+    "name": "David Nice Builders",
+    "status": "Owner-supplied approved client artwork",
+    "original": "david nice logo.jpeg",
+    "originalWidth": 447,
+    "originalHeight": 447,
+    "alpha": false,
+    "sha256": "90dc0716c166b083f3b1b24709ff864ff4885d181848a1dc7bca8c1065c5a535",
+    "served": "/assets/img/david-nice-builders-logo.webp",
+    "width": 427,
+    "height": 238,
+    "bytes": 34060
+  },
+  {
+    "name": "UMA Geotechnical Construction",
+    "status": "Owner-supplied approved client artwork",
+    "original": "uma-logo.jpeg",
+    "originalWidth": 447,
+    "originalHeight": 447,
+    "alpha": false,
+    "sha256": "368e21f3c1dcc35e029afeab27df6583f41a399a43b0ad8af6e9035d025145a1",
+    "served": "/assets/img/uma-logo.webp",
+    "width": 431,
+    "height": 147,
+    "bytes": 38170
+  },
+  {
+    "name": "Meever USA",
+    "status": "Owner-supplied approved client artwork",
+    "original": "meever-usa-logo.png",
+    "originalWidth": 750,
+    "originalHeight": 693,
+    "alpha": true,
+    "sha256": "0159b3502a733704f35783546c4b26bbb5c29b7593d82293bff6942ad9ef3cb2",
+    "served": "/assets/img/meever-usa-logo.webp",
+    "width": 241,
+    "height": 300,
+    "bytes": 25150
+  }
+]

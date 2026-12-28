@@ -1,4 +1,4 @@
-import { detail } from './collections.mjs'
+import { articleDate, detail } from './collections.mjs'
 import { guides } from '../data/guides.mjs'
 export { guides }
 import {
@@ -16,12 +16,10 @@ import {
 import {
   label,
   link,
-  photo,
   more,
   button,
   esc,
   list,
-  cards,
   logos,
   contacts,
   strip,
@@ -34,10 +32,9 @@ const directory = (items) =>
 const unique = (arr) => [...new Set(arr)]
 function capabilities() {
   return container(
-    cards(core.slice(0, 3)) +
-      directory(
+    directory(
         [
-          ['Core Services', core.slice(3)],
+          ['Core Services', core],
           ...unique(services.map((p) => p.topic))
             .sort()
             .map((t) => [t, services.filter((p) => !core.includes(p) && p.topic === t)]),
@@ -46,18 +43,13 @@ function capabilities() {
   )
 }
 function markets() {
-  return container(
-    groups
-      .map(
-        ([name, items]) =>
-          `<section class="directory">${heading(name)}${cards(items.slice(0, 3))}${list(items.slice(3))}</section>`,
-      )
-      .join(''),
-  )
+  return container(directory(groups))
 }
 function portfolio() {
   return container(
-    `<div id="featured">${cards([featured, ...projects.filter((p) => p !== featured)])}</div><section class="directory">${heading('Additional Field Work')}<p>Completed scopes also include Fort Eustis miscellaneous metals and stud welding, fixed roof ladders, billboard and university sign steel, transfer station chute repairs, galvanized solar pile splices and storefront reinforcement.</p></section>`,
+    `<div id="featured" class="project-index">${[featured, ...projects.filter((p) => p !== featured)].map(
+      (p) => `<article><small>${esc(p.setting)}</small><h2>${link(p.title, p.url)}</h2><p>${esc(p.intro)}</p></article>`,
+    ).join('')}</div><section class="directory">${heading('Additional Field Work')}<p>Completed scopes also include Fort Eustis miscellaneous metals and stud welding, fixed roof ladders, billboard and university sign steel, transfer station chute repairs, galvanized solar pile splices and storefront reinforcement.</p></section>`,
   )
 }
 function insights() {
@@ -69,7 +61,7 @@ function insights() {
       .map((c) => `<option>${esc(c)}</option>`)
       .join(
         '',
-      )}</select></label><div class="posts">${blog.map((p) => `<a class="post" href="${p.url}" data-category="${esc(p.category)}">${photo(p.image, '', false, '(max-width:680px) 92vw, 30vw')}<div><small>${esc(p.category)}</small>${heading(p.title)}</div></a>`).join('')}</div>`,
+      )}</select></label><div class="posts">${blog.map((p) => `<article class="post" data-category="${esc(p.category)}"><div class="post-meta"><small>${esc(p.category)}</small>${articleDate(p.date)}</div><h2>${link(p.title, p.url)}</h2><p>${esc(p.intro)}</p></article>`).join('')}</div>`,
   )
 }
 function areas() {

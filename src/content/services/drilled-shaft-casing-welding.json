@@ -3,5 +3,6 @@
   "topic": "Foundations",
   "image": "drive",
   "intro": "We work alongside drill crews to fit extensions and weld casing sections for shaft installation. Changes in bore depth can alter the splice plan during a shift.",
-  "planning": "Provide shaft identifiers, casing dimensions and permanent or temporary designation. Include available crane time and the inspection release process."
+  "planning": "Provide shaft identifiers, casing dimensions and permanent or temporary designation. Include available crane time and the inspection release process.",
+  "scopeReview": "Separate casing segments staged at ground level from splices that hold the drill crew in place. Give diameters, wall thicknesses and approximate lengths by shaft, and show the handoff to inspection before the rig advances."
 }

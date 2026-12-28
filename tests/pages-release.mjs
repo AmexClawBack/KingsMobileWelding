@@ -57,6 +57,7 @@ try {
   const slug = pages.find((p) => p.url.startsWith('/blog/posts/')).url.split('/')[3]
   for (const path of [
     '/contact.html?ref=book#quote',
+    '/docs.html?ref=book#documents',
     '/posts/?slug=' + slug + '&ref=article',
     '/industries/commercial-industrial/',
     '/about/',

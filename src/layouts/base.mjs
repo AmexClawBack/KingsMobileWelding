@@ -2,7 +2,7 @@ import { co } from '../content.mjs'
 import { header } from '../components/header.mjs'
 import { footer } from '../components/footer.mjs'
 import { seo, breadcrumbs } from '../components/seo.mjs'
-import { photo, callout, label, esc } from '../components/shared.mjs'
+import { pagePhoto, callout, label, esc } from '../components/shared.mjs'
 import { home } from './home.mjs'
 import { inside } from './details.mjs'
 const tags = {
@@ -22,5 +22,5 @@ export function render(p, v) {
  <link rel="preload" href="/assets/teko-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/site.css?v=${v}">
  <script defer src="/assets/site.js?v=${v}" data-ga="${co.analytics}" data-origin="${co.url}"></script>
  ${contact ? script('forms') : root ? script('video') : ''}</head><body>
- ${header()}<main id="main">${root ? home() : `${breadcrumbs(p)}<section class="intro"><div>${label(p.category || tags[p.type] || co.brand)}<h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p></div>${photo(p.image, '', true)}</section>${inside(p)}`}${p.noindex || contact ? '' : callout()}</main>${footer()}</body></html>`
+ ${header()}<main id="main">${root ? home() : `${breadcrumbs(p)}<section class="intro${p.photos.lead ? '' : ' intro-text'}"><div>${label(p.category || tags[p.type] || co.brand)}<h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p></div>${pagePhoto(p.photos.lead, 'lead', '(max-width: 700px) 100vw, (max-width: 960px) 42vw, 45vw')}</section>${inside(p)}`}${p.noindex || contact ? '' : callout()}</main>${footer()}</body></html>`
 }

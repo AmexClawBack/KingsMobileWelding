@@ -28,6 +28,8 @@
     "build": "node scripts/build.mjs",
     "sitemap": "npm run build",
     "check:content": "node src/content.mjs",
+    "check:photos": "node scripts/check-photos.mjs",
+    "review:photos": "node scripts/photo-review.mjs",
     "check:links": "node tests/crawl.mjs",
     "check:seo": "node tests/crawl.mjs",
     "check:duplicates": "node tests/crawl.mjs",
@@ -38,7 +40,7 @@
     "test:a11y": "node tests/responsive.mjs",
     "test:performance": "node tests/performance.mjs",
     "test:inheritance": "node tests/inheritance.mjs",
-    "check": "npm run build && npm run check:links",
+    "check": "npm run build && npm run check:links && npm run check:photos",
     "test": "npm run check && npm run test:inheritance && npm run test:responsive && npm run test:pages && npm run test:analytics",
     "cms:import": "node scripts/import-posts.mjs"
   }

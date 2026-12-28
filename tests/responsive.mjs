@@ -4,7 +4,7 @@ import { serve } from '../scripts/server.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { co, blog } from '../src/content.mjs'
-const dir = 'reports/after'
+const dir = process.env.KMW_REVIEW_OUTPUT || 'reports/after'
 fs.mkdirSync(dir, { recursive: true })
 const server = serve(4188),
   url = 'http://127.0.0.1:4188'
@@ -185,12 +185,28 @@ async function functionality() {
     await page.fill('#name', 'Local Test')
     await page.fill('#email', 'preview@example.com')
     await page.fill('#message', 'Local mock')
+    const submit = page.locator('form button')
+    const previous = received
+    for (const sizes of [Array(11).fill(1), [25_000_001], Array(4).fill(25_000_000)]) {
+      await page.locator('#attachments').evaluate((input, bytes) => {
+        const data = new DataTransfer()
+        const buffer = new Uint8Array(Math.max(...bytes))
+        for (const [i, size] of bytes.entries())
+          data.items.add(new File([buffer.subarray(0, size)], 'large-' + i + '.pdf', { type: 'application/pdf' }))
+        input.files = data.files
+      }, sizes)
+      await submit.click()
+      await page.getByRole('status').filter({ hasText: 'Choose up to 10 attachments' }).waitFor()
+      assert.equal(received, previous)
+    }
     await page.setInputFiles('#attachments', {
       name: 'sample.pdf',
       mimeType: 'application/pdf',
       buffer: Buffer.from('Local test'),
     })
-    const submit = page.locator('form button')
+    status = 413
+    await submit.click()
+    await page.getByText('The attachments are too large', { exact: false }).waitFor()
     status = 422
     await submit.click()
     await page.getByText('We could not confirm', { exact: false }).waitFor()
@@ -199,7 +215,10 @@ async function functionality() {
     if (path === '/contact/') await page.waitForURL('**/quote-request-received/')
     else await page.getByText('Thank you. Your information', { exact: false }).waitFor()
   }
-  assert.equal(received, 4)
+  assert.equal(received, 6)
+  await page.goto(url + '/docs.html?ref=bookmark#documents')
+  assert.equal(page.url(), url + '/procurement/?ref=bookmark#documents')
+  assert.equal(await page.locator('#documents').count(), 1)
   await page.goto(url + '/contact/?request=documents')
   assert.match(await page.inputValue('#message'), /prequalification/)
   await page.close()

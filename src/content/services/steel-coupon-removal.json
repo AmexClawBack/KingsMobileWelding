@@ -3,5 +3,6 @@
   "topic": "Steel",
   "image": "girder",
   "intro": "We remove steel samples at locations designated by the project engineer and restore the member to the approved detail. This can support evaluation of existing roof steel before a solar retrofit.",
-  "planning": "Provide the sample layout, identification and handoff instructions, temporary support responsibilities and the restoration detail. The project team directs testing and engineering."
+  "planning": "Provide the sample layout, identification and handoff instructions, temporary support responsibilities and the restoration detail. The project team directs testing and engineering.",
+  "scopeReview": "Mark the member and sampling location on the drawings. Identify who will issue the sampling and restoration details, who receives and labels the coupon, and when the repaired member can be inspected before finishes go back."
 }

@@ -1,0 +1,1015 @@
+[
+  {
+    "name": "home",
+    "route": "/",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "Certified Field\nWelding for Heavy\nConstruction",
+    "cls": 0.0211,
+    "initialAssets": [
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      }
+    ],
+    "photoBytesAcrossPage": 131516
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "Certified Field\nWelding for Heavy\nConstruction",
+    "cls": 0.004,
+    "initialAssets": [
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      }
+    ],
+    "photoBytesAcrossPage": 131516
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "Certified Field\nWelding for Heavy\nConstruction",
+    "cls": 0.0002,
+    "initialAssets": [
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      },
+      {
+        "url": "/media/field-480.avif",
+        "bytes": 13789
+      }
+    ],
+    "photoBytesAcrossPage": 131516
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "Certified Field\nWelding for Heavy\nConstruction",
+    "cls": 0.0004,
+    "initialAssets": [
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/trestle-880.avif",
+        "bytes": 85288
+      },
+      {
+        "url": "/media/field-480.avif",
+        "bytes": 13789
+      }
+    ],
+    "photoBytesAcrossPage": 186341
+  },
+  {
+    "name": "home",
+    "route": "/",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "Certified Field\nWelding for Heavy\nConstruction",
+    "cls": 0.0005,
+    "initialAssets": [
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/trestle-880.avif",
+        "bytes": 85288
+      }
+    ],
+    "photoBytesAcrossPage": 205231
+  },
+  {
+    "name": "blog",
+    "route": "/blog/",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "Insights & Articles",
+    "photo": "/media/welder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 320,
+    "cls": 0,
+    "initialAssets": [
+      {
+        "url": "/media/welder-480.avif",
+        "bytes": 9933
+      },
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      },
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      }
+    ],
+    "photoBytesAcrossPage": 484002
+  },
+  {
+    "name": "blog",
+    "route": "/blog/",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "Insights & Articles",
+    "photo": "/media/welder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 390,
+    "cls": 0,
+    "initialAssets": [
+      {
+        "url": "/media/welder-480.avif",
+        "bytes": 9933
+      },
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      }
+    ],
+    "photoBytesAcrossPage": 484002
+  },
+  {
+    "name": "blog",
+    "route": "/blog/",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "Insights & Articles",
+    "photo": "/media/welder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 322.546875,
+    "cls": 0.0648,
+    "initialAssets": [
+      {
+        "url": "/media/welder-480.avif",
+        "bytes": 9933
+      },
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      },
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/roof-480.avif",
+        "bytes": 25022
+      },
+      {
+        "url": "/media/frame-480.avif",
+        "bytes": 31626
+      }
+    ],
+    "photoBytesAcrossPage": 484002
+  },
+  {
+    "name": "blog",
+    "route": "/blog/",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "Insights & Articles",
+    "photo": "/media/welder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 460.796875,
+    "cls": 0.0524,
+    "initialAssets": [
+      {
+        "url": "/media/welder-480.avif",
+        "bytes": 9933
+      },
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      },
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/roof-480.avif",
+        "bytes": 25022
+      },
+      {
+        "url": "/media/frame-480.avif",
+        "bytes": 31626
+      },
+      {
+        "url": "/media/ladder-480.avif",
+        "bytes": 21487
+      },
+      {
+        "url": "/media/marine-480.avif",
+        "bytes": 35538
+      }
+    ],
+    "photoBytesAcrossPage": 484002
+  },
+  {
+    "name": "blog",
+    "route": "/blog/",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "Insights & Articles",
+    "photo": "/media/welder-880.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 648,
+    "cls": 0.0276,
+    "initialAssets": [
+      {
+        "url": "/media/welder-880.avif",
+        "bytes": 21797
+      },
+      {
+        "url": "/media/steel-480.avif",
+        "bytes": 44633
+      },
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      },
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/pile-480.avif",
+        "bytes": 26137
+      },
+      {
+        "url": "/media/roof-480.avif",
+        "bytes": 25022
+      },
+      {
+        "url": "/media/frame-480.avif",
+        "bytes": 31626
+      },
+      {
+        "url": "/media/ladder-480.avif",
+        "bytes": 21487
+      },
+      {
+        "url": "/media/marine-480.avif",
+        "bytes": 35538
+      }
+    ],
+    "photoBytesAcrossPage": 495866
+  },
+  {
+    "name": "coupon",
+    "route": "/services/steel-coupon-removal/",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "Steel Coupon Removal & Repairs",
+    "photo": "/media/girder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 320,
+    "cls": 0.013,
+    "initialAssets": [
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      }
+    ],
+    "photoBytesAcrossPage": 16877
+  },
+  {
+    "name": "coupon",
+    "route": "/services/steel-coupon-removal/",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "Steel Coupon Removal & Repairs",
+    "photo": "/media/girder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 390,
+    "cls": 0.0151,
+    "initialAssets": [
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      }
+    ],
+    "photoBytesAcrossPage": 16877
+  },
+  {
+    "name": "coupon",
+    "route": "/services/steel-coupon-removal/",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "Steel Coupon Removal & Repairs",
+    "photo": "/media/girder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 322.546875,
+    "cls": 0.0138,
+    "initialAssets": [
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      }
+    ],
+    "photoBytesAcrossPage": 16877
+  },
+  {
+    "name": "coupon",
+    "route": "/services/steel-coupon-removal/",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "Steel Coupon Removal & Repairs",
+    "photo": "/media/girder-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 460.796875,
+    "cls": 0.0003,
+    "initialAssets": [
+      {
+        "url": "/media/girder-480.avif",
+        "bytes": 16877
+      }
+    ],
+    "photoBytesAcrossPage": 16877
+  },
+  {
+    "name": "coupon",
+    "route": "/services/steel-coupon-removal/",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "Steel Coupon Removal & Repairs",
+    "photo": "/media/girder-880.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 648,
+    "cls": 0.0003,
+    "initialAssets": [
+      {
+        "url": "/media/girder-880.avif",
+        "bytes": 45561
+      }
+    ],
+    "photoBytesAcrossPage": 45561
+  },
+  {
+    "name": "locks",
+    "route": "/industries/locks-dams/",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "Locks & Dams",
+    "photo": "/media/sheet-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 320,
+    "cls": 0.0314,
+    "initialAssets": [
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      }
+    ],
+    "photoBytesAcrossPage": 20078
+  },
+  {
+    "name": "locks",
+    "route": "/industries/locks-dams/",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "Locks & Dams",
+    "photo": "/media/sheet-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 390,
+    "cls": 0.0001,
+    "initialAssets": [
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      }
+    ],
+    "photoBytesAcrossPage": 20078
+  },
+  {
+    "name": "locks",
+    "route": "/industries/locks-dams/",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "Locks & Dams",
+    "photo": "/media/sheet-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 322.546875,
+    "cls": 0,
+    "initialAssets": [
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      }
+    ],
+    "photoBytesAcrossPage": 20078
+  },
+  {
+    "name": "locks",
+    "route": "/industries/locks-dams/",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "Locks & Dams",
+    "photo": "/media/sheet-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 460.796875,
+    "cls": 0.0003,
+    "initialAssets": [
+      {
+        "url": "/media/sheet-480.avif",
+        "bytes": 20078
+      }
+    ],
+    "photoBytesAcrossPage": 20078
+  },
+  {
+    "name": "locks",
+    "route": "/industries/locks-dams/",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "Locks & Dams",
+    "photo": "/media/sheet-880.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 648,
+    "cls": 0.0099,
+    "initialAssets": [
+      {
+        "url": "/media/sheet-880.avif",
+        "bytes": 54340
+      }
+    ],
+    "photoBytesAcrossPage": 54340
+  },
+  {
+    "name": "article",
+    "route": "/blog/posts/rtu-curb-welding-explained-why-certified-mobile-welders-are-critical-for-commercial-hvac-installations/",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "RTU Curb Welding for Commercial HVAC Projects",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 320,
+    "cls": 0.0001,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "article",
+    "route": "/blog/posts/rtu-curb-welding-explained-why-certified-mobile-welders-are-critical-for-commercial-hvac-installations/",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "RTU Curb Welding for Commercial HVAC Projects",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 390,
+    "cls": 0.0001,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "article",
+    "route": "/blog/posts/rtu-curb-welding-explained-why-certified-mobile-welders-are-critical-for-commercial-hvac-installations/",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "RTU Curb Welding for Commercial HVAC Projects",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 322.546875,
+    "cls": 0.0001,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "article",
+    "route": "/blog/posts/rtu-curb-welding-explained-why-certified-mobile-welders-are-critical-for-commercial-hvac-installations/",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "RTU Curb Welding for Commercial HVAC Projects",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 460.796875,
+    "cls": 0.0004,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "article",
+    "route": "/blog/posts/rtu-curb-welding-explained-why-certified-mobile-welders-are-critical-for-commercial-hvac-installations/",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "RTU Curb Welding for Commercial HVAC Projects",
+    "photo": "/media/rig-880.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 648,
+    "cls": 0.0003,
+    "initialAssets": [
+      {
+        "url": "/media/rig-880.avif",
+        "bytes": 65479
+      }
+    ],
+    "photoBytesAcrossPage": 65479
+  },
+  {
+    "name": "guide",
+    "route": "/guides/sam-gov-registration-guide.html",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "SAM.gov Registration Guide",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 320,
+    "cls": 0.0001,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "guide",
+    "route": "/guides/sam-gov-registration-guide.html",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "SAM.gov Registration Guide",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 390,
+    "cls": 0.0001,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "guide",
+    "route": "/guides/sam-gov-registration-guide.html",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "SAM.gov Registration Guide",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 322.546875,
+    "cls": 0.0001,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "guide",
+    "route": "/guides/sam-gov-registration-guide.html",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "SAM.gov Registration Guide",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 460.796875,
+    "cls": 0.0039,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "guide",
+    "route": "/guides/sam-gov-registration-guide.html",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "SAM.gov Registration Guide",
+    "photo": "/media/rig-880.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 648,
+    "cls": 0.0003,
+    "initialAssets": [
+      {
+        "url": "/media/rig-880.avif",
+        "bytes": 65479
+      }
+    ],
+    "photoBytesAcrossPage": 65479
+  },
+  {
+    "name": "portfolio",
+    "route": "/past-performance/",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "Project Portfolio",
+    "photo": "/media/bracing-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 320,
+    "cls": 0.0163,
+    "initialAssets": [
+      {
+        "url": "/media/bracing-480.avif",
+        "bytes": 30087
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/column-480.avif",
+        "bytes": 37597
+      },
+      {
+        "url": "/media/hvac-480.avif",
+        "bytes": 21521
+      },
+      {
+        "url": "/media/tank-480.avif",
+        "bytes": 22091
+      },
+      {
+        "url": "/media/tower-480.avif",
+        "bytes": 20455
+      }
+    ],
+    "photoBytesAcrossPage": 178708
+  },
+  {
+    "name": "portfolio",
+    "route": "/past-performance/",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "Project Portfolio",
+    "photo": "/media/bracing-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 390,
+    "cls": 0,
+    "initialAssets": [
+      {
+        "url": "/media/bracing-480.avif",
+        "bytes": 30087
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/column-480.avif",
+        "bytes": 37597
+      },
+      {
+        "url": "/media/hvac-480.avif",
+        "bytes": 21521
+      },
+      {
+        "url": "/media/tank-480.avif",
+        "bytes": 22091
+      },
+      {
+        "url": "/media/tower-480.avif",
+        "bytes": 20455
+      }
+    ],
+    "photoBytesAcrossPage": 178708
+  },
+  {
+    "name": "portfolio",
+    "route": "/past-performance/",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "Project Portfolio",
+    "photo": "/media/bracing-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 322.546875,
+    "cls": 0,
+    "initialAssets": [
+      {
+        "url": "/media/bracing-480.avif",
+        "bytes": 30087
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/column-480.avif",
+        "bytes": 37597
+      },
+      {
+        "url": "/media/hvac-480.avif",
+        "bytes": 21521
+      },
+      {
+        "url": "/media/tank-480.avif",
+        "bytes": 22091
+      },
+      {
+        "url": "/media/tower-480.avif",
+        "bytes": 20455
+      }
+    ],
+    "photoBytesAcrossPage": 178708
+  },
+  {
+    "name": "portfolio",
+    "route": "/past-performance/",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "Project Portfolio",
+    "photo": "/media/bracing-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 460.796875,
+    "cls": 0.0003,
+    "initialAssets": [
+      {
+        "url": "/media/bracing-480.avif",
+        "bytes": 30087
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/column-480.avif",
+        "bytes": 37597
+      },
+      {
+        "url": "/media/hvac-480.avif",
+        "bytes": 21521
+      },
+      {
+        "url": "/media/tank-480.avif",
+        "bytes": 22091
+      },
+      {
+        "url": "/media/tower-480.avif",
+        "bytes": 20455
+      }
+    ],
+    "photoBytesAcrossPage": 178708
+  },
+  {
+    "name": "portfolio",
+    "route": "/past-performance/",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "Project Portfolio",
+    "photo": "/media/bracing-880.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 648,
+    "cls": 0.0003,
+    "initialAssets": [
+      {
+        "url": "/media/bracing-880.avif",
+        "bytes": 83368
+      },
+      {
+        "url": "/media/trestle-480.avif",
+        "bytes": 30463
+      },
+      {
+        "url": "/media/bridge-480.avif",
+        "bytes": 16494
+      },
+      {
+        "url": "/media/column-480.avif",
+        "bytes": 37597
+      },
+      {
+        "url": "/media/hvac-480.avif",
+        "bytes": 21521
+      },
+      {
+        "url": "/media/tank-480.avif",
+        "bytes": 22091
+      },
+      {
+        "url": "/media/tower-480.avif",
+        "bytes": 20455
+      }
+    ],
+    "photoBytesAcrossPage": 231989
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 320,
+    "contentWidth": 320,
+    "heading": "Request a Quote",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 320,
+    "cls": 0,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 390,
+    "contentWidth": 390,
+    "heading": "Request a Quote",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 390,
+    "cls": 0.0173,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 768,
+    "contentWidth": 768,
+    "heading": "Request a Quote",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 322.546875,
+    "cls": 0,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 1024,
+    "contentWidth": 1024,
+    "heading": "Request a Quote",
+    "photo": "/media/rig-480.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 460.796875,
+    "cls": 0.0002,
+    "initialAssets": [
+      {
+        "url": "/media/rig-480.avif",
+        "bytes": 21371
+      }
+    ],
+    "photoBytesAcrossPage": 21371
+  },
+  {
+    "name": "contact",
+    "route": "/contact/",
+    "width": 1440,
+    "contentWidth": 1440,
+    "heading": "Request a Quote",
+    "photo": "/media/rig-880.avif",
+    "photoLoaded": true,
+    "displayedPhotoWidth": 648,
+    "cls": 0.0008,
+    "initialAssets": [
+      {
+        "url": "/media/rig-880.avif",
+        "bytes": 65479
+      }
+    ],
+    "photoBytesAcrossPage": 65479
+  }
+]

@@ -3,5 +3,6 @@
   "topic": "Bridge",
   "image": "night",
   "intro": "We fit replacement or supplemental stiffeners and connector plates to existing girder webs and framing. Work follows the engineer’s repair details for each location.",
-  "planning": "Mark stiffener locations, interference from utilities or cross-frames, preparation limits and inspection hold points."
+  "planning": "Mark stiffener locations, interference from utilities or cross-frames, preparation limits and inspection hold points.",
+  "scopeReview": "Index the marked-up photos by span and girder. Identify whether the connector plate stays in place and show which stiffener or adjacent cross-frame must be accessible to verify fit before welding."
 }
